@@ -1,164 +1,58 @@
 [
   {
-    "title": "distributed-can-bus-control-panel",
-    "description": "Distributed 31-node CAN bus industrial control & engine test panel: 30 uniform STM32F103 nodes (dynamic CAN addressing, hardware strapping, internal flash routing & Local/Remote safety interlock) + 1 high-speed STM32H743 engine telemetry node (RS232/422/485, ADC/PWM) & C# WPF suite. [In Progress ~60%]",
-    "author": "behzadasadiispahani",
+    "title": "qwen4-35b-6gb-turbo",
+    "description": "Run Qwen4-35B-A3B MoE on 6GB VRAM laptops at 55-104 tok/s: Hardware-aware ReMoE routers, zero-overhead D+C shared_expert LoRA, bilingual NVFP4 DFlash 2 distillation, 8-core AVX-512 tuning, and a zero-dependency Web Control Panel + OpenAI/Anthropic API Gateway for dsh.",
+    "author": "zheznanohana",
     "platform": "github",
-    "bvid": "1516128712",
-    "url": "https://github.com/behzadasadiispahani/distributed-can-bus-control-panel",
+    "bvid": "1517397726",
+    "url": "https://github.com/zheznanohana/qwen4-35b-6gb-turbo",
     "tags": [
       "开源工程"
     ],
-    "cover": "https://avatars.githubusercontent.com/u/373678750?v=4",
-    "publish_time": "2026/12/29 05:28:03",
+    "cover": "https://avatars.githubusercontent.com/u/166991689?v=4",
+    "publish_time": "2026/12/30 00:53:11",
     "stars": 0
   },
   {
-    "title": "redmi-g-pro-2022-fancontroller",
-    "description": "Redmi G 2022 fan speed, power limit and hardware switch controller (WinUI 3 / .NET 8)",
-    "author": "YFdfs",
+    "title": "chifunda-timber-hardware-demo",
+    "description": "暂无描述",
+    "author": "kondwanimuwowo",
     "platform": "github",
-    "bvid": "1508024148",
-    "url": "https://github.com/YFdfs/redmi-g-pro-2022-fancontroller",
-    "tags": [
-      "fan-control",
-      "nvidia",
-      "power-management"
-    ],
-    "cover": "https://avatars.githubusercontent.com/u/368754404?v=4",
-    "publish_time": "2026/12/29 03:11:04",
-    "stars": 1
-  },
-  {
-    "title": "endfield-aic-avatars",
-    "description": "Unofficial Arknights: Endfield 5-state Kettu Bot Avatar Pack (16 Talos-II operators, isometric hardware & sectors)",
-    "author": "congyoubanmian",
-    "platform": "github",
-    "bvid": "1516179680",
-    "url": "https://github.com/congyoubanmian/endfield-aic-avatars",
+    "bvid": "1517624232",
+    "url": "https://github.com/kondwanimuwowo/chifunda-timber-hardware-demo",
     "tags": [
       "开源工程"
     ],
-    "cover": "https://avatars.githubusercontent.com/u/17635796?v=4",
-    "publish_time": "2026/12/29 06:21:02",
+    "cover": "https://avatars.githubusercontent.com/u/168133978?v=4",
+    "publish_time": "2026/12/30 05:27:35",
     "stars": 0
   },
   {
-    "title": "songpilot-plugins",
-    "description": "Free, open-source (MIT) hardware-calibrated audio plugins in pure Rust (CLAP, VST3, AUv2) by SongPilot",
-    "author": "SongPilotAI",
+    "title": "personal-homelab",
+    "description": "First personal HomeLab build (Ryzen 5 3600 / Proxmox VE 9.3) with full hardware, troubleshooting, and configuration documentation.",
+    "author": "santana-io",
     "platform": "github",
-    "bvid": "1516081149",
-    "url": "https://github.com/SongPilotAI/songpilot-plugins",
+    "bvid": "1515966225",
+    "url": "https://github.com/santana-io/personal-homelab",
     "tags": [
       "开源工程"
     ],
-    "cover": "https://avatars.githubusercontent.com/u/207392251?v=4",
-    "publish_time": "2026/12/29 04:36:05",
+    "cover": "https://avatars.githubusercontent.com/u/352806446?v=4",
+    "publish_time": "2026/12/29 02:22:08",
     "stars": 0
   },
   {
-    "title": "hemlin",
-    "description": "Hemlin — a small Linux OS for real hardware and virtual machines (ARM64 + x86_64), managed from a local portal. Runs by default under HemVM on macOS.",
-    "author": "PylotLight",
+    "title": "DC-Motor-Position-Control-PID-MATLAB-Simulink",
+    "description": "DC motor position control using PID, implemented in MATLAB and Simulink with state-space modelling and performance comparison against a published research paper.",
+    "author": "ArhamShah09",
     "platform": "github",
-    "bvid": "1513293108",
-    "url": "https://github.com/PylotLight/hemlin",
+    "bvid": "1517623887",
+    "url": "https://github.com/ArhamShah09/DC-Motor-Position-Control-PID-MATLAB-Simulink",
     "tags": [
       "开源工程"
     ],
-    "cover": "https://avatars.githubusercontent.com/u/7006124?v=4",
-    "publish_time": "2026/12/28 15:12:02",
-    "stars": 0
-  },
-  {
-    "title": "SandRunes",
-    "description": "Cross-vendor Vulkan & bare-metal LLM inference engine (llama.cpp) + SandRunes-Evolve closed-loop kernel optimizer. Hardware-verified kernels for Apple M1-M4 (Honeykrisp 0x6f, MoltenVK, KosmicKrisp), NVIDIA Turing+, AMD RDNA2 (Steam Deck), Intel Gen9 & UEFI: SoA quants, 1-bit popcount, MoE, GQA FlashAttention & GDN. MIT.",
-    "author": "KyaniteLabs",
-    "platform": "github",
-    "bvid": "1491563460",
-    "url": "https://github.com/KyaniteLabs/SandRunes",
-    "tags": [
-      "1-bit",
-      "apple-silicon",
-      "asahi-linux"
-    ],
-    "cover": "https://avatars.githubusercontent.com/u/272754061?v=4",
-    "publish_time": "2026/12/28 07:20:28",
-    "stars": 12
-  },
-  {
-    "title": "labdock",
-    "description": "Remote serial consoles, hardware debugging and verified firmware programming over Tailscale. One Rust CLI for macOS, Linux and OpenWrt.",
-    "author": "chihosin",
-    "platform": "github",
-    "bvid": "1512891225",
-    "url": "https://github.com/chihosin/labdock",
-    "tags": [
-      "开源工程"
-    ],
-    "cover": "https://avatars.githubusercontent.com/u/4188078?v=4",
-    "publish_time": "2026/12/26 18:35:24",
-    "stars": 0
-  },
-  {
-    "title": "WidgetMotion",
-    "description": "Smooth 30-60 fps animations inside iOS Home Screen, StandBy, and Lock Screen widgets using 100% public WidgetKit APIs (59.4 fps hardware-verified)",
-    "author": "abredykhin",
-    "platform": "github",
-    "bvid": "1516167328",
-    "url": "https://github.com/abredykhin/WidgetMotion",
-    "tags": [
-      "animation",
-      "ios",
-      "standby"
-    ],
-    "cover": "https://avatars.githubusercontent.com/u/1122984?v=4",
-    "publish_time": "2026/12/29 06:19:14",
-    "stars": 0
-  },
-  {
-    "title": "gfx906-stack",
-    "description": "Support, recipes and optimizations for AMD gfx906 GPUs (Radeon VII, Radeon Pro VII, Instinct MI50/MI60): Proxmox passthrough, ROCm, Strata and llama.cpp patches, benchmarks and CI on real hardware",
-    "author": "labteral",
-    "platform": "github",
-    "bvid": "1501454330",
-    "url": "https://github.com/labteral/gfx906-stack",
-    "tags": [
-      "agent-skill",
-      "amd",
-      "claude-code-skill"
-    ],
-    "cover": "https://avatars.githubusercontent.com/u/65279027?v=4",
-    "publish_time": "2026/12/27 12:31:54",
-    "stars": 4
-  },
-  {
-    "title": "LOKI",
-    "description": "ND Controller card Emulator — an RP2350-based card that plugs into the Norsk Data ND-100/ND-110/ND-120 backplane and emulates peripherals (papertape, floppy DMA, SMD disk). KiCad hardware, design documentation, and FreeRTOS firmware.                                                                                       ",
-    "author": "RetroCoreLabs",
-    "platform": "github",
-    "bvid": "1303807584",
-    "url": "https://github.com/RetroCoreLabs/LOKI",
-    "tags": [
-      "开源工程"
-    ],
-    "cover": "https://avatars.githubusercontent.com/u/207554385?v=4",
-    "publish_time": "2026/12/15 22:50:52",
-    "stars": 0
-  },
-  {
-    "title": "bit-ohc-d1-mathworks-matlab-simulink",
-    "description": "BIT Open Hiring Challenges Week 1 - Domain 1 (MathWorks MATLAB & Simulink) - Kavin V R (7376251EE148)",
-    "author": "Kavin-nexora",
-    "platform": "github",
-    "bvid": "1516177467",
-    "url": "https://github.com/Kavin-nexora/bit-ohc-d1-mathworks-matlab-simulink",
-    "tags": [
-      "开源工程"
-    ],
-    "cover": "https://avatars.githubusercontent.com/u/266432285?v=4",
-    "publish_time": "2026/12/29 06:18:54",
+    "cover": "https://avatars.githubusercontent.com/u/65812990?v=4",
+    "publish_time": "2026/12/30 05:27:11",
     "stars": 0
   },
   {
@@ -178,112 +72,62 @@
     "stars": 73
   },
   {
-    "title": "catalog",
-    "description": "Curated, patched, and hardware-validated Flatpak catalog and storefront for flat.software",
-    "author": "flatport",
+    "title": "gfx906-stack",
+    "description": "Support, recipes and optimizations for AMD gfx906 GPUs (Radeon VII, Radeon Pro VII, Instinct MI50/MI60): Proxmox passthrough, ROCm, Strata and llama.cpp patches, benchmarks and CI on real hardware",
+    "author": "labteral",
     "platform": "github",
-    "bvid": "1512285359",
-    "url": "https://github.com/flatport/catalog",
+    "bvid": "1501454330",
+    "url": "https://github.com/labteral/gfx906-stack",
+    "tags": [
+      "agent-skill",
+      "amd",
+      "claude-code-skill"
+    ],
+    "cover": "https://avatars.githubusercontent.com/u/65279027?v=4",
+    "publish_time": "2026/12/27 12:31:54",
+    "stars": 4
+  },
+  {
+    "title": "CoolerBridge",
+    "description": "Linux laptop boost control with an explicit hardware match, read-only checks and a tested cooldown policy.",
+    "author": "Protocol-X-01",
+    "platform": "github",
+    "bvid": "1514187292",
+    "url": "https://github.com/Protocol-X-01/CoolerBridge",
     "tags": [
       "开源工程"
     ],
-    "cover": "https://avatars.githubusercontent.com/u/374603415?v=4",
-    "publish_time": "2026/12/28 09:21:52",
+    "cover": "https://avatars.githubusercontent.com/u/162386925?v=4",
+    "publish_time": "2026/12/30 05:26:09",
     "stars": 0
   },
   {
-    "title": "ampup",
-    "description": "USB volume mixer replacement app for the Turn Up hardware. Per-app audio control, RGB lighting, macro buttons.",
-    "author": "audioslayer",
+    "title": "Top-Heavy-Duty-Truck-Trailer-Parts-Suppliers-in-Edmonton-for-Reliable-Fleet-Support",
+    "description": "Looking for the best heavy-duty truck and trailer parts in Edmonton? Finding the right supplier for commercial vehicle maintenance can make a big difference. Whether you need brake components, chassis hardware, cooling systems, electrical parts, or everyday shop supplies, choosing an experienced and dependable truck parts team is important. ",
+    "author": "mstrucktrailerparts",
     "platform": "github",
-    "bvid": "1175794976",
-    "url": "https://github.com/audioslayer/ampup",
-    "tags": [
-      "audio-mixer",
-      "csharp",
-      "dotnet"
-    ],
-    "cover": "https://avatars.githubusercontent.com/u/47957672?v=4",
-    "publish_time": "2026/12/26 19:57:03",
-    "stars": 31
-  },
-  {
-    "title": "SerialForge",
-    "description": "SerialForge — Zero-install browser hardware workbench (Web Serial / WebUSB / WebBluetooth / WebSocket, OpenThing v2 bidirectional protocol engine, multi-lane oscilloscope & ESP32 suite)",
-    "author": "kongdayan",
-    "platform": "github",
-    "bvid": "721536325",
-    "url": "https://github.com/kongdayan/SerialForge",
+    "bvid": "1517622534",
+    "url": "https://github.com/mstrucktrailerparts/Top-Heavy-Duty-Truck-Trailer-Parts-Suppliers-in-Edmonton-for-Reliable-Fleet-Support",
     "tags": [
       "开源工程"
     ],
-    "cover": "https://avatars.githubusercontent.com/u/19552144?v=4",
-    "publish_time": "2026/12/29 04:48:13",
-    "stars": 3
-  },
-  {
-    "title": "falcon-racing-rear-driveline",
-    "description": "Design and analysis of a rear driveline package and Torsen-type limited-slip differential for the Falcon Racing 2026 Formula Student car. Final-year mechanical engineering project.",
-    "author": "NeoNdCraft",
-    "platform": "github",
-    "bvid": "1515216640",
-    "url": "https://github.com/NeoNdCraft/falcon-racing-rear-driveline",
-    "tags": [
-      "ansys",
-      "cad",
-      "driveline"
-    ],
-    "cover": "https://avatars.githubusercontent.com/u/333107910?v=4",
-    "publish_time": "2026/12/29 06:14:49",
+    "cover": "https://avatars.githubusercontent.com/u/372167453?v=4",
+    "publish_time": "2026/12/30 05:25:42",
     "stars": 0
   },
   {
-    "title": "pcbsmith",
-    "description": "Text-to-PCB engine for AI agents: describe a circuit in YAML, get a routed, DRC-clean, JLCPCB-ready KiCad board (schematic, Gerbers, BOM, CPL, 3D renders).",
-    "author": "wellkilo",
+    "title": "Echoscape-MPC-plugin-manager",
+    "description": "Echoscape MPC plugin manager",
+    "author": "Echoscape",
     "platform": "github",
-    "bvid": "1516172811",
-    "url": "https://github.com/wellkilo/pcbsmith",
+    "bvid": "1499249314",
+    "url": "https://github.com/Echoscape/Echoscape-MPC-plugin-manager",
     "tags": [
-      "ai-agents",
-      "autorouting",
-      "claude-code"
+      "开源工程"
     ],
-    "cover": "https://avatars.githubusercontent.com/u/150929960?v=4",
-    "publish_time": "2026/12/29 06:15:03",
+    "cover": "https://avatars.githubusercontent.com/u/56422149?v=4",
+    "publish_time": "2026/12/22 04:49:15",
     "stars": 0
-  },
-  {
-    "title": "orbitscan-studio",
-    "description": "Open-source single-iPhone millimeter 3D scanner, CAD-verified motorized AutoRig hardware (WIP), universal Mesh-to-CAD MCP tools, and multi-provider AI/CAD connector.",
-    "author": "hone1er",
-    "platform": "github",
-    "bvid": "1495669302",
-    "url": "https://github.com/hone1er/orbitscan-studio",
-    "tags": [
-      "3d-printing",
-      "3d-scanning",
-      "ai-agents"
-    ],
-    "cover": "https://avatars.githubusercontent.com/u/24376928?v=4",
-    "publish_time": "2026/12/29 04:15:41",
-    "stars": 66
-  },
-  {
-    "title": "Win11-Optimize-MuraiVaccine",
-    "description": "Windows OS optimization & 0.0ms VSYNC testbed. A personal archive by a single gamer exploring Windows optimizers and tweaks for gaming since Windows 2000 made settings accessible. After following raw hardware benchmarks across forums, communities, and YouTube, discovering browser benchmarks led to this verification log.",
-    "author": "dayblossom",
-    "platform": "github",
-    "bvid": "1490645141",
-    "url": "https://github.com/dayblossom/Win11-Optimize-MuraiVaccine",
-    "tags": [
-      "1230v2",
-      "144hz",
-      "5700x"
-    ],
-    "cover": "https://avatars.githubusercontent.com/u/361856015?v=4",
-    "publish_time": "2026/12/25 07:01:05",
-    "stars": 1
   },
   {
     "title": "Luminux",
@@ -310,520 +154,264 @@
       "开源工程"
     ],
     "cover": "https://avatars.githubusercontent.com/u/96768305?v=4",
-    "publish_time": "2026/12/29 06:09:48",
+    "publish_time": "2026/12/30 04:37:36",
+    "stars": 33
+  },
+  {
+    "title": "NumberHardwareCalculateStructure",
+    "description": "ロジックICでブループリント計算回路を創ってみたい",
+    "author": "radiann-kswg",
+    "platform": "github",
+    "bvid": "1517583126",
+    "url": "https://github.com/radiann-kswg/NumberHardwareCalculateStructure",
+    "tags": [
+      "开源工程"
+    ],
+    "cover": "https://avatars.githubusercontent.com/u/70576897?v=4",
+    "publish_time": "2026/12/30 05:25:31",
     "stars": 0
   },
   {
-    "title": "ascend-sci-kernel",
-    "description": "ASK (ascend-sci-kernel): AI for Science cross-hardware NPU/GPU kernel benchmark (82 pure-PyTorch ops, 4,100 cases, 32 SHA-pinned repos, aligned with Huawei CANN Bench)",
-    "author": "MasterSummer",
+    "title": "CircuitSage25",
+    "description": "Lawish Bhatia | B.Tech Electronics and Communication Engineering at IIIT Una | Aspiring VLSI and RTL Design Engineer | Exploring digital design, hardware verification, FPGA development, computer architecture and embedded systems.",
+    "author": "CircuitSage25",
     "platform": "github",
-    "bvid": "1499500883",
-    "url": "https://github.com/MasterSummer/ascend-sci-kernel",
+    "bvid": "1512090020",
+    "url": "https://github.com/CircuitSage25/CircuitSage25",
     "tags": [
-      "ai-for-science",
-      "ascend-npu",
-      "cann-bench"
+      "开源工程"
     ],
-    "cover": "https://avatars.githubusercontent.com/u/73457310?v=4",
-    "publish_time": "2026/12/29 06:11:38",
+    "cover": "https://avatars.githubusercontent.com/u/373439024?v=4",
+    "publish_time": "2026/12/26 06:34:55",
     "stars": 0
   },
   {
-    "title": "Revive-Studio-Pro",
-    "description": "Professional Windows software for analog video capture, VHS and film restoration, AI-powered upscaling, audio enhancement, and digital preservation. Featuring lossless recording, advanced restoration filters, and hardware-accelerated encoding.",
-    "author": "Aaronstanley78",
+    "title": "moth-os",
+    "description": "Tiny, plain & old-hardware-friendly Linux",
+    "author": "qqqqr250",
     "platform": "github",
-    "bvid": "1515767301",
-    "url": "https://github.com/Aaronstanley78/Revive-Studio-Pro",
+    "bvid": "1472871357",
+    "url": "https://github.com/qqqqr250/moth-os",
     "tags": [
-      "analog-video",
-      "digital-preservation",
-      "ffmpeg"
+      "bookworm",
+      "cli",
+      "debian"
     ],
-    "cover": "https://avatars.githubusercontent.com/u/285165741?v=4",
-    "publish_time": "2026/12/29 05:04:24",
-    "stars": 17
-  },
-  {
-    "title": "computer-lab-management-system",
-    "description": "A simple CRUD-based BCA 4th Semester web project for managing college computer laboratories. It includes computer inventory management, lab availability monitoring, hardware issue reporting, fault tracking, and maintenance records with role-based access for administrators, lab assistants, and students.",
-    "author": "mahendramahara",
-    "platform": "github",
-    "bvid": "1458738020",
-    "url": "https://github.com/mahendramahara/computer-lab-management-system",
-    "tags": [
-      "crud",
-      "crud-app",
-      "crud-application"
-    ],
-    "cover": "https://avatars.githubusercontent.com/u/108380435?v=4",
-    "publish_time": "2026/12/29 06:19:40",
+    "cover": "https://avatars.githubusercontent.com/u/207029341?v=4",
+    "publish_time": "2026/12/24 09:59:56",
     "stars": 1
   },
   {
-    "title": "opengeni",
-    "description": "Open, self-hostable agentic service for organizations — durable, replayable agent sessions, human approvals, governed credentials and memory, running in managed sandboxes or on your own hardware. Apache-2.0.",
-    "author": "Cloudgeni-ai",
+    "title": "LOOP-SHIFTER-MPC-VST",
+    "description": "Loop Shifter MPC VST",
+    "author": "Echoscape",
     "platform": "github",
-    "bvid": "1212552738",
-    "url": "https://github.com/Cloudgeni-ai/opengeni",
-    "tags": [
-      "agent-runtime",
-      "agents",
-      "ai-agents"
-    ],
-    "cover": "https://avatars.githubusercontent.com/u/192358198?v=4",
-    "publish_time": "2026/12/19 12:10:15",
-    "stars": 233
-  },
-  {
-    "title": "PGPony",
-    "description": "Private OpenPGP for iPhone. Hardware security keys, post-quantum keys, no tracking. Open source.",
-    "author": "norsehorse-dev",
-    "platform": "github",
-    "bvid": "1516167466",
-    "url": "https://github.com/norsehorse-dev/PGPony",
-    "tags": [
-      "encryption",
-      "ios",
-      "nfc"
-    ],
-    "cover": "https://avatars.githubusercontent.com/u/294333888?v=4",
-    "publish_time": "2026/12/29 06:09:19",
-    "stars": 0
-  },
-  {
-    "title": "tscd48-tmp",
-    "description": "TypeScript library for controlling the CD48 Coincidence Counter via the Web Serial API. Published to npm.",
-    "author": "OpenPhysics",
-    "platform": "github",
-    "bvid": "1137019025",
-    "url": "https://github.com/OpenPhysics/tscd48-tmp",
-    "tags": [
-      "cd48",
-      "coincidence-counter",
-      "hardware"
-    ],
-    "cover": "https://avatars.githubusercontent.com/u/320654724?v=4",
-    "publish_time": "2026/12/29 06:10:48",
-    "stars": 0
-  },
-  {
-    "title": "de2AlteraOptics",
-    "description": "Web interface for a DE2 FPGA coincidence counter (quantum optics: A, B, AB, C, AC, BC)",
-    "author": "OpenPhysics",
-    "platform": "github",
-    "bvid": "1465793878",
-    "url": "https://github.com/OpenPhysics/de2AlteraOptics",
-    "tags": [
-      "coincidence-counter",
-      "fpga",
-      "hardware"
-    ],
-    "cover": "https://avatars.githubusercontent.com/u/320654724?v=4",
-    "publish_time": "2026/12/29 06:10:51",
-    "stars": 0
-  },
-  {
-    "title": "rattlen64",
-    "description": "Formally verified Nintendo 64 hardware model written in total Rattle",
-    "author": "wharlewts",
-    "platform": "github",
-    "bvid": "1512458296",
-    "url": "https://github.com/wharlewts/rattlen64",
+    "bvid": "1492239219",
+    "url": "https://github.com/Echoscape/LOOP-SHIFTER-MPC-VST",
     "tags": [
       "开源工程"
     ],
-    "cover": "https://avatars.githubusercontent.com/u/195396498?v=4",
-    "publish_time": "2026/12/27 04:13:12",
-    "stars": 0
-  },
-  {
-    "title": "jscd48-tmp",
-    "description": "JavaScript library for controlling the CD48 Coincidence Counter via the Web Serial API. Published to npm.",
-    "author": "OpenPhysics",
-    "platform": "github",
-    "bvid": "1135161149",
-    "url": "https://github.com/OpenPhysics/jscd48-tmp",
-    "tags": [
-      "cd48",
-      "coincidence-counter",
-      "hardware"
-    ],
-    "cover": "https://avatars.githubusercontent.com/u/320654724?v=4",
-    "publish_time": "2026/12/29 06:10:49",
-    "stars": 0
-  },
-  {
-    "title": "pascoTS",
-    "description": "TypeScript/JavaScript library for connecting to PASCO Wireless sensors in web browsers using Web Bluetooth.",
-    "author": "OpenPhysics",
-    "platform": "github",
-    "bvid": "1140099621",
-    "url": "https://github.com/OpenPhysics/pascoTS",
-    "tags": [
-      "hardware",
-      "pasco",
-      "physics"
-    ],
-    "cover": "https://avatars.githubusercontent.com/u/320654724?v=4",
-    "publish_time": "2026/11/7 19:14:42",
-    "stars": 0
-  },
-  {
-    "title": "pycd48",
-    "description": "Python library for controlling the CD48 Coincidence Counter via USB serial. Supports Linux, macOS, and Windows.",
-    "author": "OpenPhysics",
-    "platform": "github",
-    "bvid": "1134679786",
-    "url": "https://github.com/OpenPhysics/pycd48",
-    "tags": [
-      "cd48",
-      "coincidence-counter",
-      "hardware"
-    ],
-    "cover": "https://avatars.githubusercontent.com/u/320654724?v=4",
-    "publish_time": "2026/12/29 06:11:04",
-    "stars": 0
-  },
-  {
-    "title": "feelTechFunctionGenerator",
-    "description": "Control a FeelTech FY3200S function generator from the browser over Web Serial.",
-    "author": "OpenPhysics",
-    "platform": "github",
-    "bvid": "1370399909",
-    "url": "https://github.com/OpenPhysics/feelTechFunctionGenerator",
-    "tags": [
-      "function-generator",
-      "hardware",
-      "physics"
-    ],
-    "cover": "https://avatars.githubusercontent.com/u/320654724?v=4",
-    "publish_time": "2026/11/7 19:14:36",
+    "cover": "https://avatars.githubusercontent.com/u/56422149?v=4",
+    "publish_time": "2026/12/30 05:21:09",
     "stars": 1
   },
   {
-    "title": "tektronixOscilloscope",
-    "description": "Capture waveforms from a Tektronix TBS1072B-EDU oscilloscope in the browser over WebUSB/USBTMC.",
-    "author": "OpenPhysics",
+    "title": "LENO",
+    "description": "Local voice assistant for robot conversations with interruption handling, a JSON event interface and hardware-free simulation tests on leno-v3.",
+    "author": "jeevanreddy744",
     "platform": "github",
-    "bvid": "1370478410",
-    "url": "https://github.com/OpenPhysics/tektronixOscilloscope",
-    "tags": [
-      "hardware",
-      "oscilloscope",
-      "physics"
-    ],
-    "cover": "https://avatars.githubusercontent.com/u/320654724?v=4",
-    "publish_time": "2026/11/7 19:14:39",
-    "stars": 0
-  },
-  {
-    "title": "ratnes",
-    "description": "A hardware-accurate NES emulator in Rattle that doubles as a formal semantics of the console. We have nintendo at home.",
-    "author": "mikolalysenko",
-    "platform": "github",
-    "bvid": "1503317963",
-    "url": "https://github.com/mikolalysenko/ratnes",
+    "bvid": "1383728990",
+    "url": "https://github.com/jeevanreddy744/LENO",
     "tags": [
       "开源工程"
     ],
-    "cover": "https://avatars.githubusercontent.com/u/231686?v=4",
-    "publish_time": "2026/12/28 20:45:20",
-    "stars": 110
-  },
-  {
-    "title": "SIN",
-    "description": "Super INference · A hardware-specialized LLM engine and experimental kernel lab for AMD Strix Halo. HIP · Zen 5 · Blood · FTLC",
-    "author": "JH427",
-    "platform": "github",
-    "bvid": "1514389691",
-    "url": "https://github.com/JH427/SIN",
-    "tags": [
-      "gfx1151",
-      "gguf",
-      "hip"
-    ],
-    "cover": "https://avatars.githubusercontent.com/u/82404128?v=4",
-    "publish_time": "2026/12/28 14:03:23",
-    "stars": 1
-  },
-  {
-    "title": "fablock-plugin",
-    "description": "Thin MCP plugin manifests, workflow skill, and zero-drift STDIO bridge for FabLock deterministic PCB pre-fab sign-off (G1-G6).",
-    "author": "fablock-io",
-    "platform": "github",
-    "bvid": "1516167427",
-    "url": "https://github.com/fablock-io/fablock-plugin",
-    "tags": [
-      "ai-agents",
-      "claude-code",
-      "cursor"
-    ],
-    "cover": "https://avatars.githubusercontent.com/u/375014939?v=4",
-    "publish_time": "2026/12/29 06:09:12",
+    "cover": "https://avatars.githubusercontent.com/u/308760446?v=4",
+    "publish_time": "2026/12/30 05:26:11",
     "stars": 0
   },
   {
-    "title": "evidence",
-    "description": "The measurements behind Vault Genome: what each run on hardware recorded, as the machines wrote it",
-    "author": "vault-genome",
+    "title": "project-dreamland",
+    "description": "Project Dreamland — Autonomous Symbolic Discovery, Z3/Q(x) Proof Kernel, 512-Dim Hippocampal Cortex & Embodied Hardware Bridges (MIT)",
+    "author": "GOLDRATER",
     "platform": "github",
-    "bvid": "1516062339",
-    "url": "https://github.com/vault-genome/evidence",
-    "tags": [
-      "ai-continuity",
-      "attestation",
-      "confidential-computing"
-    ],
-    "cover": "https://avatars.githubusercontent.com/u/282001307?v=4",
-    "publish_time": "2026/12/29 04:15:24",
-    "stars": 0
-  },
-  {
-    "title": "oatform-nail-collector-benchmark",
-    "description": "Open CC BY 4.0 commercial nail dust collector benchmark dataset: 19 models, OEM filter specs, dimensions, acoustics & 3-year salon TCO (OATFORM Studio Hardware).",
-    "author": "ostrovpolio337-maker",
-    "platform": "github",
-    "bvid": "1516166575",
-    "url": "https://github.com/ostrovpolio337-maker/oatform-nail-collector-benchmark",
-    "tags": [
-      "benchmark-dataset",
-      "cc-by-4-0",
-      "commercial-hardware"
-    ],
-    "cover": "https://avatars.githubusercontent.com/u/358589187?v=4",
-    "publish_time": "2026/12/29 06:08:44",
-    "stars": 0
-  },
-  {
-    "title": "hookprobe",
-    "description": "🛡️ The AI that blocks hackers while you sleep. Runs on cheap hardware. When someone in Tokyo gets attacked, you're protected in 30 seconds. Source-available: free for home networks and university research, commercial licence for businesses. One node's detection → everyone's protection.",
-    "author": "hookprobe",
-    "platform": "github",
-    "bvid": "818765314",
-    "url": "https://github.com/hookprobe/hookprobe",
-    "tags": [
-      "ai-security",
-      "cybersecurity",
-      "ebpf"
-    ],
-    "cover": "https://avatars.githubusercontent.com/u/173571741?v=4",
-    "publish_time": "2026/12/29 06:11:39",
-    "stars": 55
-  },
-  {
-    "title": "Self-Hosted",
-    "description": "Concord Voice server for your own hardware: installer, lifecycle tools, and release bundles. Runs the same end-to-end encrypted platform as the hosted service.",
-    "author": "Concord-Voice",
-    "platform": "github",
-    "bvid": "1359565266",
-    "url": "https://github.com/Concord-Voice/Self-Hosted",
-    "tags": [
-      "concord-voice",
-      "docker",
-      "e2ee"
-    ],
-    "cover": "https://avatars.githubusercontent.com/u/264583090?v=4",
-    "publish_time": "2026/12/15 11:58:42",
-    "stars": 2
-  },
-  {
-    "title": "rigscope",
-    "description": "Hardware info, sensors, benchmarks, GPU and stress tests, drive health and fleet audit for Windows and Linux. Desktop app and CLI in Rust.",
-    "author": "cdmx-in",
-    "platform": "github",
-    "bvid": "1511851552",
-    "url": "https://github.com/cdmx-in/rigscope",
-    "tags": [
-      "benchmark",
-      "disk-health",
-      "egui"
-    ],
-    "cover": "https://avatars.githubusercontent.com/u/137166088?v=4",
-    "publish_time": "2026/12/26 08:20:41",
-    "stars": 0
-  },
-  {
-    "title": "pinproof",
-    "description": "100% zero-AI MCU & hardware wiring preflight studio for I2C address collisions, ESP32 boot-strapping pins, 5V->3.3V hazards, pull-up math & LDO thermal checks.",
-    "author": "ZeroneBlaize",
-    "platform": "github",
-    "bvid": "1516165736",
-    "url": "https://github.com/ZeroneBlaize/pinproof",
+    "bvid": "1513286544",
+    "url": "https://github.com/GOLDRATER/project-dreamland",
     "tags": [
       "开源工程"
     ],
-    "cover": "https://avatars.githubusercontent.com/u/48653476?v=4",
-    "publish_time": "2026/12/29 06:07:31",
+    "cover": "https://avatars.githubusercontent.com/u/368085734?v=4",
+    "publish_time": "2026/12/27 03:28:21",
     "stars": 0
   },
   {
-    "title": "humanoid-pc-controller",
-    "description": "Diagnose humanoid URDF and MJCF models, generate walking profiles and test balance in MuJoCo. Compare direct control with virtual CAN without robot hardware.",
-    "author": "lvmtl",
+    "title": "OpenRecord",
+    "description": "OpenRecord — Free, open-source screen recorder and live streaming software for Windows, built in Rust. An OBS Studio alternative with native multistreaming, instant replay, dynamic stream delay, multi-canvas recording, hardware encoding and advanced audio routing for gamers and content creators.",
+    "author": "BuuDevOff",
     "platform": "github",
-    "bvid": "1503211345",
-    "url": "https://github.com/lvmtl/humanoid-pc-controller",
+    "bvid": "1493765103",
+    "url": "https://github.com/BuuDevOff/OpenRecord",
     "tags": [
-      "bipedal-locomotion",
-      "cpp",
-      "humanoid"
+      "audio-mixer",
+      "game-capture",
+      "game-recording"
     ],
-    "cover": "https://avatars.githubusercontent.com/u/370710112?v=4",
-    "publish_time": "2026/12/28 10:58:08",
-    "stars": 1
+    "cover": "https://avatars.githubusercontent.com/u/58151047?v=4",
+    "publish_time": "2026/12/30 05:28:23",
+    "stars": 18
   },
   {
-    "title": "iiif150-r2022-nixos",
-    "description": "Declarative NixOS hardware port & pure-Nix mainline-based Linux 7.1 kernel for IIIF150 R2022 (MediaTek MT6785)",
-    "author": "makriq-fun",
+    "title": "lineageos-zinwa-p26",
+    "description": "LineageOS 24.0 (Android 17) community builds and hardware patches for the Zinwa P26",
+    "author": "dexxa057",
     "platform": "github",
-    "bvid": "1515621002",
-    "url": "https://github.com/makriq-fun/iiif150-r2022-nixos",
+    "bvid": "1511638871",
+    "url": "https://github.com/dexxa057/lineageos-zinwa-p26",
     "tags": [
-      "aarch64",
-      "headless-server",
-      "linux-kernel"
+      "开源工程"
     ],
-    "cover": "https://avatars.githubusercontent.com/u/359193716?v=4",
-    "publish_time": "2026/12/28 22:28:29",
+    "cover": "https://avatars.githubusercontent.com/u/115740726?v=4",
+    "publish_time": "2026/12/25 17:33:45",
     "stars": 0
   },
   {
-    "title": "LawreayOS",
-    "description": "A lightweight, elegant Linux operating system built for everyday productivity, older hardware, and developers.",
-    "author": "lawreay",
+    "title": "device-mask",
+    "description": "Per-app device identity & EID spoofer for LSPosed. 1177 models, 220 countries, and a strong, stable connection between the app and the module — mask hardware profiles safely while keeping your real device untouched.",
+    "author": "SnzLabs",
     "platform": "github",
-    "bvid": "1515428417",
-    "url": "https://github.com/lawreay/LawreayOS",
+    "bvid": "1458399690",
+    "url": "https://github.com/SnzLabs/device-mask",
     "tags": [
-      "开源工程"
+      "android",
+      "device-spoofer",
+      "eid"
     ],
-    "cover": "https://avatars.githubusercontent.com/u/166345939?v=4",
-    "publish_time": "2026/12/28 16:54:11",
-    "stars": 0
+    "cover": "https://avatars.githubusercontent.com/u/189696784?v=4",
+    "publish_time": "2026/12/28 10:28:35",
+    "stars": 9
   },
   {
-    "title": "Basic-Computer-Course-",
-    "description": "Basic Computer Course – Complete notes for beginners covering computer fundamentals, MS Office, Internet, hardware, software, and basic computer skills.",
-    "author": "vn4710928-lang",
-    "platform": "github",
-    "bvid": "1513400170",
-    "url": "https://github.com/vn4710928-lang/Basic-Computer-Course-",
-    "tags": [
-      "开源工程"
-    ],
-    "cover": "https://avatars.githubusercontent.com/u/374144134?v=4",
-    "publish_time": "2026/12/27 06:38:46",
-    "stars": 1
-  },
-  {
-    "title": "edge-ai-lab",
-    "description": "Code from the Edge AI Lab YouTube channel: AI on tiny, cheap hardware, one folder per video",
-    "author": "fitandpredict",
-    "platform": "github",
-    "bvid": "1464716990",
-    "url": "https://github.com/fitandpredict/edge-ai-lab",
-    "tags": [
-      "开源工程"
-    ],
-    "cover": "https://avatars.githubusercontent.com/u/358913988?v=4",
-    "publish_time": "2026/12/16 16:30:25",
-    "stars": 5
-  },
-  {
-    "title": "Part-07-PCB-and-Embedded",
-    "description": "Part 07: PCB Design & Embedded Systems — KiCad PCB, ESP, STM32, ARM, Firmware, and Hardware Debugging",
-    "author": "MahediIslamNadim",
-    "platform": "github",
-    "bvid": "1507739610",
-    "url": "https://github.com/MahediIslamNadim/Part-07-PCB-and-Embedded",
-    "tags": [
-      "开源工程"
-    ],
-    "cover": "https://avatars.githubusercontent.com/u/221849788?v=4",
-    "publish_time": "2026/12/22 21:05:34",
-    "stars": 0
-  },
-  {
-    "title": "shree-hardware",
+    "title": "surya-plywood-hardware",
     "description": "暂无描述",
-    "author": "mustafat52",
+    "author": "suryasharmaup61-byte",
     "platform": "github",
-    "bvid": "1516163149",
-    "url": "https://github.com/mustafat52/shree-hardware",
+    "bvid": "1517616918",
+    "url": "https://github.com/suryasharmaup61-byte/surya-plywood-hardware",
     "tags": [
       "开源工程"
     ],
-    "cover": "https://avatars.githubusercontent.com/u/114147039?v=4",
-    "publish_time": "2026/12/29 06:10:09",
+    "cover": "https://avatars.githubusercontent.com/u/375440530?v=4",
+    "publish_time": "2026/12/30 05:22:17",
     "stars": 0
   },
   {
-    "title": "Hardware-level-consciousness-emulation",
-    "description": "Hardware Level consciousness emulation without NARCISSISM or FAULTS to SELF CHECK.   OS agnostic/ AI MODEL agnostic   ONLY hardware compile dependant",
-    "author": "han39835",
+    "title": "awesome-smart-irrigation",
+    "description": "A curated list of resources for smart irrigation controllers, evapotranspiration modeling, automated watering hardware, micro-climate sensing, and water conservation technologies.",
+    "author": "awelist",
     "platform": "github",
-    "bvid": "1501240468",
-    "url": "https://github.com/han39835/Hardware-level-consciousness-emulation",
+    "bvid": "1443548818",
+    "url": "https://github.com/awelist/awesome-smart-irrigation",
     "tags": [
-      "ai",
-      "collapse",
-      "conscience"
+      "awesome",
+      "awesome-list",
+      "awesome-lists"
     ],
-    "cover": "https://avatars.githubusercontent.com/u/35085593?v=4",
-    "publish_time": "2026/12/29 03:51:24",
-    "stars": 2
+    "cover": "https://avatars.githubusercontent.com/u/154399305?v=4",
+    "publish_time": "2026/11/17 17:15:19",
+    "stars": 1
   },
   {
-    "title": "veriboard",
-    "description": "Formally verified AI-native PCB engine centered on reusable Verified Circuit Blocks.",
-    "author": "YoouC1",
+    "title": "picoframe",
+    "description": "579 KiB native macOS remote desktop (host + viewer). 120 fps hardware HEVC/H.264 + Opus over P2P WebRTC, Privacy Curtain, zero third-party libraries.",
+    "author": "viktor-silakov",
     "platform": "github",
-    "bvid": "1511292781",
-    "url": "https://github.com/YoouC1/veriboard",
+    "bvid": "1512578484",
+    "url": "https://github.com/viktor-silakov/picoframe",
     "tags": [
-      "eda",
-      "formal-verification",
-      "hardware"
+      "apple-silicon",
+      "blood-lang",
+      "low-latency"
     ],
-    "cover": "https://avatars.githubusercontent.com/u/29855216?v=4",
-    "publish_time": "2026/12/25 11:22:23",
+    "cover": "https://avatars.githubusercontent.com/u/23633060?v=4",
+    "publish_time": "2026/12/29 13:37:43",
     "stars": 0
   },
   {
-    "title": "sandvisor",
-    "description": "Fast, full-featured, hardware-isolated desktop sandboxes for Windows 11.",
-    "author": "JerryLinLinLin",
+    "title": "open-hardware-protocol",
+    "description": "Open Hardware Protocol — A Rust MCP gateway for label printers, scales, cameras, scanners, 3D printers, mobile robots and robot arms.",
+    "author": "xuyuan-hub",
     "platform": "github",
-    "bvid": "1485358007",
-    "url": "https://github.com/JerryLinLinLin/sandvisor",
+    "bvid": "1517564097",
+    "url": "https://github.com/xuyuan-hub/open-hardware-protocol",
     "tags": [
-      "app-isolation",
-      "behavior-monitoring",
-      "cli-automation"
+      "开源工程"
     ],
-    "cover": "https://avatars.githubusercontent.com/u/61572787?v=4",
-    "publish_time": "2026/12/29 04:23:24",
-    "stars": 2
+    "cover": "https://avatars.githubusercontent.com/u/52224702?v=4",
+    "publish_time": "2026/12/30 05:22:18",
+    "stars": 0
   },
   {
-    "title": "picoforge",
-    "description": "A desktop utility for configuring and managing hardware security keys running RS-Key or pico-fido firmware.",
-    "author": "librekeys",
+    "title": "meshcore-firmware",
+    "description": "A MeshCore fork with deep diagnostics and field reliability: crash-survival logging, boot and low-voltage protection, and MQTT mesh-observation publishing. Companion, observer and repeater roles on Heltec, RAK, XIAO, SenseCAP and RadioCore hardware.",
+    "author": "OffbandMesh",
     "platform": "github",
-    "bvid": "1130194506",
-    "url": "https://github.com/librekeys/picoforge",
+    "bvid": "1258883459",
+    "url": "https://github.com/OffbandMesh/meshcore-firmware",
     "tags": [
-      "fido2",
-      "gnupg",
-      "gpui"
+      "esp32-s3",
+      "heltec",
+      "lora"
     ],
-    "cover": "https://avatars.githubusercontent.com/u/253655950?v=4",
-    "publish_time": "2026/12/27 21:39:24",
-    "stars": 484
+    "cover": "https://avatars.githubusercontent.com/u/293278429?v=4",
+    "publish_time": "2026/12/26 23:25:01",
+    "stars": 28
+  },
+  {
+    "title": "RIGKIT",
+    "description": "Vendor-neutral Windows 10/11 power toolkit with hardware-aware Low-Spec Mode, diagnostics, cleanup, network checks, and undoable registry tweaks.",
+    "author": "cdwthmstr",
+    "platform": "github",
+    "bvid": "1515279114",
+    "url": "https://github.com/cdwthmstr/RIGKIT",
+    "tags": [
+      "diagnostics",
+      "gaming",
+      "low-spec"
+    ],
+    "cover": "https://avatars.githubusercontent.com/u/214678311?v=4",
+    "publish_time": "2026/12/28 14:57:42",
+    "stars": 1
+  },
+  {
+    "title": "media.cpp",
+    "description": "Advanced multimodal data processing on mainstream consumer hardware — lightweight audio/video tools in C++23 + ggml/GGUF",
+    "author": "longredzhong",
+    "platform": "github",
+    "bvid": "1516296142",
+    "url": "https://github.com/longredzhong/media.cpp",
+    "tags": [
+      "audio-processing",
+      "cpp",
+      "ggml"
+    ],
+    "cover": "https://avatars.githubusercontent.com/u/29575929?v=4",
+    "publish_time": "2026/12/30 03:12:58",
+    "stars": 0
+  },
+  {
+    "title": "Power-Budget",
+    "description": "电源预算(Power Budget)—电源树驱动的硬件开发(Hardware Development Driven by Power Tree) #嘉立创EDA AI生态热身赛",
+    "author": "VinChan-Hi",
+    "platform": "github",
+    "bvid": "1493735001",
+    "url": "https://github.com/VinChan-Hi/Power-Budget",
+    "tags": [
+      "budget",
+      "easyeda",
+      "easyeda-api"
+    ],
+    "cover": "https://avatars.githubusercontent.com/u/63457345?v=4",
+    "publish_time": "2026/12/23 07:52:23",
+    "stars": 4
   },
   {
     "title": "halo-2-anbernic-h700",
@@ -842,427 +430,615 @@
     "stars": 1
   },
   {
-    "title": "argus-core",
-    "description": "Minimal, general GPU hardware telemetry primitives for Hopper (sm_90) and Blackwell (sm_100/sm_120): raw 32B PMA packets, UnitSight per-unit LOPDATA XOR counters/waveforms, simultaneous PC+SM-PM, SQL.",
-    "author": "Bankminer78",
+    "title": "pwemacmonitor",
+    "description": "Menu-bar hardware monitor for Apple Silicon Macs — per-core residency, GPU, Neural Engine and DRAM power, die/SSD temperatures, fans. One self-contained app, no dependencies.",
+    "author": "kenshinice-ai",
     "platform": "github",
-    "bvid": "1515817085",
-    "url": "https://github.com/Bankminer78/argus-core",
+    "bvid": "1343307869",
+    "url": "https://github.com/kenshinice-ai/pwemacmonitor",
     "tags": [
-      "开源工程"
-    ],
-    "cover": "https://avatars.githubusercontent.com/u/107563620?v=4",
-    "publish_time": "2026/12/29 00:19:24",
-    "stars": 0
-  },
-  {
-    "title": "mpc_navigation",
-    "description": "暂无描述",
-    "author": "eieioF11",
-    "platform": "github",
-    "bvid": "868373402",
-    "url": "https://github.com/eieioF11/mpc_navigation",
-    "tags": [
-      "开源工程"
-    ],
-    "cover": "https://avatars.githubusercontent.com/u/57821360?v=4",
-    "publish_time": "2026/12/29 06:18:21",
-    "stars": 0
-  },
-  {
-    "title": "makingsensebali",
-    "description": "A bioregional citizen-sensing campaign for Bali by Fab Lab Bali. Open-hardware sensors, open data, WhatsApp-based community reports. Forkable as Making Sense [your city] for Fab City chapters.",
-    "author": "Meaningful-Design-Group",
-    "platform": "github",
-    "bvid": "1233620908",
-    "url": "https://github.com/Meaningful-Design-Group/makingsensebali",
-    "tags": [
-      "air-quality",
-      "bali",
-      "bioregional"
-    ],
-    "cover": "https://avatars.githubusercontent.com/u/266919535?v=4",
-    "publish_time": "2026/11/23 23:39:31",
-    "stars": 5
-  },
-  {
-    "title": "passport-m1-android16",
-    "description": "Unofficial Android 16 (crDroid/microG) device tree, patches and docs for the Passport-shaped M1 (new hardware). Source-only.",
-    "author": "guyiicn",
-    "platform": "github",
-    "bvid": "1516148681",
-    "url": "https://github.com/guyiicn/passport-m1-android16",
-    "tags": [
-      "开源工程"
-    ],
-    "cover": "https://avatars.githubusercontent.com/u/27840691?v=4",
-    "publish_time": "2026/12/29 05:51:25",
-    "stars": 0
-  },
-  {
-    "title": "emp-ot",
-    "description": "Oblivious Transfer, Oblivious Transfer Extension and Variations",
-    "author": "emp-toolkit",
-    "platform": "github",
-    "bvid": "60801935",
-    "url": "https://github.com/emp-toolkit/emp-ot",
-    "tags": [
-      "mpc",
-      "oblivious-transfer",
-      "secure-computation"
-    ],
-    "cover": "https://avatars.githubusercontent.com/u/19827341?v=4",
-    "publish_time": "2026/11/11 14:17:16",
-    "stars": 191
-  },
-  {
-    "title": "tinysorter",
-    "description": "Compact, lower-cost, easy-to-maintain LEGO sorter for educational robotics teams and hobbyists (inspired by Basically Sorter V2), designed and documented with AI agents.",
-    "author": "donmerendolo",
-    "platform": "github",
-    "bvid": "1509305195",
-    "url": "https://github.com/donmerendolo/tinysorter",
-    "tags": [
-      "3d-printing",
-      "build123d",
-      "first-lego-league"
-    ],
-    "cover": "https://avatars.githubusercontent.com/u/16578631?v=4",
-    "publish_time": "2026/12/27 16:16:26",
-    "stars": 1
-  },
-  {
-    "title": "HardwareVisualizer",
-    "description": "A cross-platform hardware monitor with real-time metrics, local history, and customizable dashboards.",
-    "author": "shm11C3",
-    "platform": "github",
-    "bvid": "809304638",
-    "url": "https://github.com/shm11C3/HardwareVisualizer",
-    "tags": [
-      "cpu",
-      "cpu-monitoring",
-      "gpu-monitoring"
-    ],
-    "cover": "https://avatars.githubusercontent.com/u/78523393?v=4",
-    "publish_time": "2026/12/26 07:58:49",
-    "stars": 192
-  },
-  {
-    "title": "roemer",
-    "description": "Roemer: open-source numerical relativity in Rust, on hardware anyone can buy. Black holes, neutron stars and gravitational waves on CPU and NVIDIA/AMD GPUs, computationally equivalent to the last bit.",
-    "author": "ncnielsen",
-    "platform": "github",
-    "bvid": "1511056915",
-    "url": "https://github.com/ncnielsen/roemer",
-    "tags": [
-      "black-holes",
-      "cuda",
-      "general-relativity"
-    ],
-    "cover": "https://avatars.githubusercontent.com/u/16329785?v=4",
-    "publish_time": "2026/12/25 07:21:30",
-    "stars": 0
-  },
-  {
-    "title": "PQCHardwareFileVault",
-    "description": "Hardware-backed post-quantum file encryption and decryption for Windows using ML-KEM-1024, ML-DSA-87, AES-256-GCM, Windows Hello, and Google Titan Security Key.",
-    "author": "SyuzouinYukyu",
-    "platform": "github",
-    "bvid": "1516161176",
-    "url": "https://github.com/SyuzouinYukyu/PQCHardwareFileVault",
-    "tags": [
-      "aes-256-gcm",
-      "cryptography",
-      "csharp"
-    ],
-    "cover": "https://avatars.githubusercontent.com/u/139725317?v=4",
-    "publish_time": "2026/12/29 06:04:27",
-    "stars": 0
-  },
-  {
-    "title": "localagents",
-    "description": "MCP server that delegates Claude Code agent work to local models (llama.cpp / vLLM) on your own hardware",
-    "author": "ccebelenski",
-    "platform": "github",
-    "bvid": "1347893931",
-    "url": "https://github.com/ccebelenski/localagents",
-    "tags": [
-      "agents",
-      "claude-code",
-      "llama-cpp"
-    ],
-    "cover": "https://avatars.githubusercontent.com/u/13528102?v=4",
-    "publish_time": "2026/12/16 18:57:04",
-    "stars": 26
-  },
-  {
-    "title": "histv-universal",
-    "description": "An overengineered oversimplified hardware-agnostic frontend for FFMPEG",
-    "author": "obelisk-complex",
-    "platform": "github",
-    "bvid": "1173035825",
-    "url": "https://github.com/obelisk-complex/histv-universal",
-    "tags": [
-      "开源工程"
-    ],
-    "cover": "https://avatars.githubusercontent.com/u/265670482?v=4",
-    "publish_time": "2026/12/28 00:17:05",
-    "stars": 177
-  },
-  {
-    "title": "silicon",
-    "description": "Verified hardware description language",
-    "author": "zarubaf",
-    "platform": "github",
-    "bvid": "1410207517",
-    "url": "https://github.com/zarubaf/silicon",
-    "tags": [
-      "开源工程"
-    ],
-    "cover": "https://avatars.githubusercontent.com/u/199415?v=4",
-    "publish_time": "2026/10/27 00:25:48",
-    "stars": 0
-  },
-  {
-    "title": "Summer2027-Internships",
-    "description": "Summer 2027 software engineering, data science, AI, quant, product management, and hardware internship postings. Updated daily by Simplify and Pitt CSC.",
-    "author": "SimplifyJobs",
-    "platform": "github",
-    "bvid": "266417772",
-    "url": "https://github.com/SimplifyJobs/Summer2027-Internships",
-    "tags": [
-      "data-science",
-      "fall-2026",
-      "github"
-    ],
-    "cover": "https://avatars.githubusercontent.com/u/63759855?v=4",
-    "publish_time": "2026/12/29 06:15:31",
-    "stars": 48916
-  },
-  {
-    "title": "c-slash-slash",
-    "description": "C// — a systems language for extreme-performance AI and direct hardware control (Rust compiler → C++20 / CUDA)",
-    "author": "sek789102-maker",
-    "platform": "github",
-    "bvid": "1498260455",
-    "url": "https://github.com/sek789102-maker/c-slash-slash",
-    "tags": [
-      "开源工程"
-    ],
-    "cover": "https://avatars.githubusercontent.com/u/308598402?v=4",
-    "publish_time": "2026/12/29 02:52:43",
-    "stars": 0
-  },
-  {
-    "title": "kasbokar-registry",
-    "description": "KasboKar activation registry (issued licences, hardware-bound keys and status)",
-    "author": "mansoor511",
-    "platform": "github",
-    "bvid": "1512016012",
-    "url": "https://github.com/mansoor511/kasbokar-registry",
-    "tags": [
-      "开源工程"
-    ],
-    "cover": "https://avatars.githubusercontent.com/u/191976751?v=4",
-    "publish_time": "2026/12/26 02:12:32",
-    "stars": 0
-  },
-  {
-    "title": "frogbot",
-    "description": "The open-source Lego bricks for coding agents. Give your AI the tested parts every app needs.",
-    "author": "frogbotai",
-    "platform": "github",
-    "bvid": "1305456129",
-    "url": "https://github.com/frogbotai/frogbot",
-    "tags": [
-      "agent-framework",
-      "ai",
-      "ai-agents"
-    ],
-    "cover": "https://avatars.githubusercontent.com/u/262032247?v=4",
-    "publish_time": "2026/11/30 04:08:39",
-    "stars": 6
-  },
-  {
-    "title": "LocalAI",
-    "description": "LocalAI is the open-source AI engine. Run any model - LLMs, vision, voice, image, video - on any hardware. No GPU required.",
-    "author": "mudler",
-    "platform": "github",
-    "bvid": "615869301",
-    "url": "https://github.com/mudler/LocalAI",
-    "tags": [
-      "agents",
-      "ai",
-      "api"
-    ],
-    "cover": "https://avatars.githubusercontent.com/u/2420543?v=4",
-    "publish_time": "2026/12/29 03:57:44",
-    "stars": 51209
-  },
-  {
-    "title": "mac-checkup",
-    "description": "Is your Mac healthy, and is it safe? Hardware checks, a homemade virus scanner and an experimental VPN in one free Mac app, with a little jet on your desktop.",
-    "author": "ilov3x1m",
-    "platform": "github",
-    "bvid": "1516136521",
-    "url": "https://github.com/ilov3x1m/mac-checkup",
-    "tags": [
-      "antivirus",
       "apple-silicon",
-      "hardware-monitoring"
+      "ioreport",
+      "macos"
     ],
-    "cover": "https://avatars.githubusercontent.com/u/294596217?v=4",
-    "publish_time": "2026/12/29 05:37:05",
-    "stars": 0
-  },
-  {
-    "title": "blind-rfq-award-desk",
-    "description": "Market infrastructure for AI hardware: a verified buyer posts one request for quote, verified dealers answer with blind firm quotes, and the buyer awards exactly one — creating a binding trade both sides can track to settlement, with every state change on the record.",
-    "author": "vishalgwu",
-    "platform": "github",
-    "bvid": "1512257324",
-    "url": "https://github.com/vishalgwu/blind-rfq-award-desk",
-    "tags": [
-      "开源工程"
-    ],
-    "cover": "https://avatars.githubusercontent.com/u/181032978?v=4",
-    "publish_time": "2026/12/29 05:45:59",
-    "stars": 0
-  },
-  {
-    "title": "arduino-robotics-simulator-lab",
-    "description": "Free Arduino Uno simulator in the browser. Build circuits, write real Arduino code, find errors and drive a robot. Guided lessons and robot challenges. No hardware needed.",
-    "author": "arbindpd96",
-    "platform": "github",
-    "bvid": "1512536874",
-    "url": "https://github.com/arbindpd96/arduino-robotics-simulator-lab",
-    "tags": [
-      "arduino",
-      "arduino-simulator",
-      "arduino-uno"
-    ],
-    "cover": "https://avatars.githubusercontent.com/u/20431615?v=4",
-    "publish_time": "2026/12/28 15:09:24",
+    "cover": "https://avatars.githubusercontent.com/u/287854068?v=4",
+    "publish_time": "2026/11/11 12:22:29",
     "stars": 3
   },
   {
-    "title": "CircuitAvishkar-2.0-Infineon-Week1",
-    "description": "A structured learning portfolio for Infineon Technologies – Challenge 15: CircuitAvishkar 2.0, Domain 3: Emerging Technologies. Documents Week 1 activities, including baseline assessment in computing and digital safety, approved tool installation, laboratory safety practices, computer hardware and operating system fundamentals.",
-    "author": "kavinp-20",
+    "title": "Weightless",
+    "description": "A lightweight LLM distilled from a local teacher model for constrained hardware. Built around narrow, verifiable tasks, deterministic data filtering, and multi-tier benchmarks rather than bloated general-purpose chat on weak machines.",
+    "author": "MT25MB",
     "platform": "github",
-    "bvid": "1516156922",
-    "url": "https://github.com/kavinp-20/CircuitAvishkar-2.0-Infineon-Week1",
+    "bvid": "1485293203",
+    "url": "https://github.com/MT25MB/Weightless",
+    "tags": [
+      "benchmarks",
+      "edge-ai",
+      "gguf"
+    ],
+    "cover": "https://avatars.githubusercontent.com/u/148401452?v=4",
+    "publish_time": "2026/12/30 00:19:24",
+    "stars": 5
+  },
+  {
+    "title": "fpga-triangle-rasterizer",
+    "description": "A small GPU in SystemVerilog for the DE10-Lite FPGA: hardware triangle rasterizer, double-buffered frame buffer and VGA output.",
+    "author": "tajsangra",
+    "platform": "github",
+    "bvid": "1517440452",
+    "url": "https://github.com/tajsangra/fpga-triangle-rasterizer",
     "tags": [
       "开源工程"
     ],
-    "cover": "https://avatars.githubusercontent.com/u/249401470?v=4",
-    "publish_time": "2026/12/29 05:58:11",
+    "cover": "https://avatars.githubusercontent.com/u/248421544?v=4",
+    "publish_time": "2026/12/30 01:51:12",
     "stars": 0
   },
   {
-    "title": "Remote-Tech-Jobs",
-    "description": "Remote tech jobs open to people in the US, intern to staff: software, AI/ML, data, security, product and hardware. Updated every hour by Wobo.",
-    "author": "Wobo-ai",
+    "title": "US-Engineering-Internships-2027",
+    "description": "Summer, Fall and Spring 2027 engineering internships and co-ops in the US: mechanical, electrical, civil, chemical, manufacturing and hardware engineering, in New York (NYC), the Bay Area, Texas, Chicago and across the country. Read from employers' own job boards, updated every 2 hours.",
+    "author": "coawp-com",
     "platform": "github",
-    "bvid": "1456244784",
-    "url": "https://github.com/Wobo-ai/Remote-Tech-Jobs",
+    "bvid": "1482656941",
+    "url": "https://github.com/coawp-com/US-Engineering-Internships-2027",
     "tags": [
-      "job-search",
-      "remote",
-      "remote-job"
+      "2027-internships",
+      "co-op",
+      "coop"
     ],
-    "cover": "https://avatars.githubusercontent.com/u/166793404?v=4",
-    "publish_time": "2026/11/27 00:14:27",
-    "stars": 0
+    "cover": "https://avatars.githubusercontent.com/u/351990844?v=4",
+    "publish_time": "2026/12/24 01:53:46",
+    "stars": 1
   },
   {
-    "title": "New-Grad-Jobs",
-    "description": "New grad tech jobs in the US for 2026 and 2027 graduates: software, AI/ML, data, security, product and hardware. Updated every hour by Wobo.",
-    "author": "Wobo-ai",
+    "title": "SCH",
+    "description": "Hardware-related documents and records are kept here.",
+    "author": "liujiatongxue-source",
     "platform": "github",
-    "bvid": "1456243922",
-    "url": "https://github.com/Wobo-ai/New-Grad-Jobs",
+    "bvid": "1517615064",
+    "url": "https://github.com/liujiatongxue-source/SCH",
     "tags": [
-      "college",
-      "entry-level",
-      "fulltime"
+      "开源工程"
     ],
-    "cover": "https://avatars.githubusercontent.com/u/166793404?v=4",
-    "publish_time": "2026/11/27 00:14:25",
+    "cover": "https://avatars.githubusercontent.com/u/375443233?v=4",
+    "publish_time": "2026/12/30 05:17:02",
     "stars": 0
   },
   {
-    "title": "Summer2027-Internships",
-    "description": "Summer 2027 tech internships in the US: software, AI/ML, data, security, product and hardware. Updated every hour by Wobo.",
-    "author": "Wobo-ai",
+    "title": "ratnes",
+    "description": "A hardware-accurate NES emulator in Rattle that doubles as a formal semantics of the console. We have nintendo at home.",
+    "author": "mikolalysenko",
     "platform": "github",
-    "bvid": "1456241852",
-    "url": "https://github.com/Wobo-ai/Summer2027-Internships",
+    "bvid": "1503317963",
+    "url": "https://github.com/mikolalysenko/ratnes",
     "tags": [
-      "college",
-      "internship",
-      "internships"
+      "开源工程"
     ],
-    "cover": "https://avatars.githubusercontent.com/u/166793404?v=4",
-    "publish_time": "2026/11/27 00:14:23",
+    "cover": "https://avatars.githubusercontent.com/u/231686?v=4",
+    "publish_time": "2026/12/30 02:19:02",
+    "stars": 113
+  },
+  {
+    "title": "airoom-plugins",
+    "description": "Independent airoom extensions, SDK and release catalog for serial, terminal and hardware design",
+    "author": "is-qian",
+    "platform": "github",
+    "bvid": "1509504907",
+    "url": "https://github.com/is-qian/airoom-plugins",
+    "tags": [
+      "开源工程"
+    ],
+    "cover": "https://avatars.githubusercontent.com/u/52726080?v=4",
+    "publish_time": "2026/12/24 02:30:06",
     "stars": 0
   },
   {
-    "title": "willoh_hardware",
+    "title": "foquito",
+    "description": "Status light (on screen and RGB hardware) for Claude Code sessions on macOS and Windows",
+    "author": "rapabru",
+    "platform": "github",
+    "bvid": "1481065104",
+    "url": "https://github.com/rapabru/foquito",
+    "tags": [
+      "claude-code",
+      "electron",
+      "macos"
+    ],
+    "cover": "https://avatars.githubusercontent.com/u/54683573?v=4",
+    "publish_time": "2026/12/30 05:15:59",
+    "stars": 0
+  },
+  {
+    "title": "RawCam-Releases",
+    "description": "Releases for RawCam. Get the most out of your camera hardware! Built in C and Kotlin",
+    "author": "Prannsss",
+    "platform": "github",
+    "bvid": "1517414827",
+    "url": "https://github.com/Prannsss/RawCam-Releases",
+    "tags": [
+      "开源工程"
+    ],
+    "cover": "https://avatars.githubusercontent.com/u/175540567?v=4",
+    "publish_time": "2026/12/30 01:14:28",
+    "stars": 0
+  },
+  {
+    "title": "Insight-Recovery-Key",
+    "description": "Fast, read-only Windows product key, software license, & hardware ID recovery tool (C# / WPF / .NET 10) with RTL/LTR UI and CLI export.",
+    "author": "InsightSoftwareHub",
+    "platform": "github",
+    "bvid": "1505061081",
+    "url": "https://github.com/InsightSoftwareHub/Insight-Recovery-Key",
+    "tags": [
+      "arabic-rtl",
+      "cli-export",
+      "csharp"
+    ],
+    "cover": "https://avatars.githubusercontent.com/u/367123842?v=4",
+    "publish_time": "2026/12/21 02:48:20",
+    "stars": 0
+  },
+  {
+    "title": "redline-app",
+    "description": "REDline: hardware test data on your own Windows PC. Download and updates.",
+    "author": "vamsz",
+    "platform": "github",
+    "bvid": "1517247034",
+    "url": "https://github.com/vamsz/redline-app",
+    "tags": [
+      "开源工程"
+    ],
+    "cover": "https://avatars.githubusercontent.com/u/149508621?v=4",
+    "publish_time": "2026/12/29 21:45:06",
+    "stars": 0
+  },
+  {
+    "title": "edge-triage-fleet",
+    "description": "Microgrid/inverter telemetry sandbox",
+    "author": "goatdjar",
+    "platform": "github",
+    "bvid": "1515026202",
+    "url": "https://github.com/goatdjar/edge-triage-fleet",
+    "tags": [
+      "开源工程"
+    ],
+    "cover": "https://avatars.githubusercontent.com/u/119997863?v=4",
+    "publish_time": "2026/12/28 18:18:30",
+    "stars": 0
+  },
+  {
+    "title": "alloy-hardware-reference",
     "description": "暂无描述",
-    "author": "Willloh1314",
+    "author": "kolwqaj9-cpu",
     "platform": "github",
-    "bvid": "669700447",
-    "url": "https://github.com/Willloh1314/willoh_hardware",
+    "bvid": "1422341400",
+    "url": "https://github.com/kolwqaj9-cpu/alloy-hardware-reference",
     "tags": [
       "开源工程"
     ],
-    "cover": "https://avatars.githubusercontent.com/u/123856081?v=4",
-    "publish_time": "2026/11/12 12:09:55",
+    "cover": "https://avatars.githubusercontent.com/u/259520194?v=4",
+    "publish_time": "2026/10/16 15:38:50",
     "stars": 0
   },
   {
-    "title": "rephone2027",
-    "description": "rePhone 2027 · Interspecies Communicator. A pocket Linux terminal for AI agents with a physical keyboard and modular backpacks. Explore eight Seeed Studio hardware designs and try the browser demo.",
-    "author": "256ericpan",
+    "title": "pectin",
+    "description": "Run macOS directly on Raspberry Pi 5, Compute Module 5 and Raspberry Pi 500+ with hardware-accelerated Metal graphics and native hardware integration.",
+    "author": "Cosmo",
     "platform": "github",
-    "bvid": "1515193239",
-    "url": "https://github.com/256ericpan/rephone2027",
+    "bvid": "1498668388",
+    "url": "https://github.com/Cosmo/pectin",
     "tags": [
-      "agent-native",
-      "early-access",
-      "interspecies-communicator"
+      "diy-electronics",
+      "macos",
+      "raspberry-pi"
     ],
-    "cover": "https://avatars.githubusercontent.com/u/20021559?v=4",
-    "publish_time": "2026/12/29 05:56:55",
+    "cover": "https://avatars.githubusercontent.com/u/6125?v=4",
+    "publish_time": "2026/12/30 05:10:30",
+    "stars": 2679
+  },
+  {
+    "title": "awesome-energy-smart-grids",
+    "description": "A curated list of resources for smart grid technology, power system simulation, renewable energy integration, energy management systems (EMS), and microgrid control.",
+    "author": "awelist",
+    "platform": "github",
+    "bvid": "1443556201",
+    "url": "https://github.com/awelist/awesome-energy-smart-grids",
+    "tags": [
+      "awesome",
+      "awesome-list",
+      "awesome-lists"
+    ],
+    "cover": "https://avatars.githubusercontent.com/u/154399305?v=4",
+    "publish_time": "2026/11/17 17:18:30",
+    "stars": 1
+  },
+  {
+    "title": "qwen38-uncensored",
+    "description": "Compare local Qwen model setup options for Mac and Windows. Inspect hardware profiles, file sizes and a small chat example before choosing a download.",
+    "author": "Wassimyounes01",
+    "platform": "github",
+    "bvid": "1335401089",
+    "url": "https://github.com/Wassimyounes01/qwen38-uncensored",
+    "tags": [
+      "gguf",
+      "llama-cpp",
+      "local-llm"
+    ],
+    "cover": "https://avatars.githubusercontent.com/u/204397604?v=4",
+    "publish_time": "2026/12/30 05:15:15",
+    "stars": 498
+  },
+  {
+    "title": "glimmer-forge",
+    "description": "Local Muse-Glimmer-1.5 experiments for long conversations and inference performance. Test which corrected facts survive compression and compare hardware settings.",
+    "author": "Wassimyounes01",
+    "platform": "github",
+    "bvid": "1515327496",
+    "url": "https://github.com/Wassimyounes01/glimmer-forge",
+    "tags": [
+      "blackwell",
+      "context-compression",
+      "kv-cache"
+    ],
+    "cover": "https://avatars.githubusercontent.com/u/204397604?v=4",
+    "publish_time": "2026/12/30 05:14:35",
     "stars": 0
   },
   {
-    "title": "amp-hardware",
-    "description": "Monorepo for our capstone team's PCBs and housing",
-    "author": "B1narySolutions",
+    "title": "system-performance",
+    "description": "A desktop monitor for Windows memory usage, process activity, and hardware sensors.",
+    "author": "icebrent",
     "platform": "github",
-    "bvid": "1432903401",
-    "url": "https://github.com/B1narySolutions/amp-hardware",
+    "bvid": "1508644852",
+    "url": "https://github.com/icebrent/system-performance",
+    "tags": [
+      "monitor-series",
+      "system-monitor",
+      "windows"
+    ],
+    "cover": "https://avatars.githubusercontent.com/u/95368363?v=4",
+    "publish_time": "2026/12/30 04:34:48",
+    "stars": 0
+  },
+  {
+    "title": "Sivryn",
+    "description": "Self-hosted, open-source Discord alternative written in Rust. Featuring crisp screen sharing: up to 4k60 with hardware AV1/H.264, voice and video via LiveKit, MLS end-to-end encryption and a native GPU-rendered desktop client. Deploy on your own domain with one docker compose up.",
+    "author": "RTBGG",
+    "platform": "github",
+    "bvid": "1425540324",
+    "url": "https://github.com/RTBGG/Sivryn",
+    "tags": [
+      "chat",
+      "dioxus",
+      "discord-alternative"
+    ],
+    "cover": "https://avatars.githubusercontent.com/u/12652550?v=4",
+    "publish_time": "2026/12/22 09:41:28",
+    "stars": 2
+  },
+  {
+    "title": "EasyEDA-Designs",
+    "description": "立创 EDA 硬件设计与 PCB 规划 | EasyEDA hardware designs",
+    "author": "zhr-nmlk",
+    "platform": "github",
+    "bvid": "1517607841",
+    "url": "https://github.com/zhr-nmlk/EasyEDA-Designs",
     "tags": [
       "开源工程"
     ],
-    "cover": "https://avatars.githubusercontent.com/u/335738499?v=4",
-    "publish_time": "2026/12/14 19:35:11",
+    "cover": "https://avatars.githubusercontent.com/u/111226611?v=4",
+    "publish_time": "2026/12/30 05:11:01",
     "stars": 0
   },
   {
-    "title": "openlepus",
-    "description": "A home router OS written in MoonBit with live Web management, automatic network rollback and pre-boot recovery. Verified in ARM64 QEMU. Physical hardware remains untested.",
-    "author": "openlepus",
+    "title": "punkOS",
+    "description": "Bootable UEFI x86-64 graphical Operating System written in 100% pure punk — zero-flicker RAM double-buffering, 6 hardware drivers",
+    "author": "punklang-dev",
     "platform": "github",
-    "bvid": "1496201571",
-    "url": "https://github.com/openlepus/openlepus",
+    "bvid": "1516465614",
+    "url": "https://github.com/punklang-dev/punkOS",
     "tags": [
       "开源工程"
     ],
-    "cover": "https://avatars.githubusercontent.com/u/368925587?v=4",
-    "publish_time": "2026/12/15 07:10:07",
+    "cover": "https://avatars.githubusercontent.com/u/375104513?v=4",
+    "publish_time": "2026/12/29 10:44:18",
+    "stars": 0
+  },
+  {
+    "title": "AnviLLM.jl",
+    "description": "Pure Julia module designed for efficient Large Language Model (LLM) inference on consumer hardware.",
+    "author": "el-oso",
+    "platform": "github",
+    "bvid": "1444604838",
+    "url": "https://github.com/el-oso/AnviLLM.jl",
+    "tags": [
+      "开源工程"
+    ],
+    "cover": "https://avatars.githubusercontent.com/u/15278831?v=4",
+    "publish_time": "2026/12/13 22:15:25",
+    "stars": 3
+  },
+  {
+    "title": "awesome-crypto-wallets",
+    "description": "A curated list of awesome resources, tools, and wallets for securely storing, managing, and transferring cryptocurrencies. This list covers software wallets, hardware wallets, multi-currency wallets, and privacy-focused options.",
+    "author": "awelist",
+    "platform": "github",
+    "bvid": "890079351",
+    "url": "https://github.com/awelist/awesome-crypto-wallets",
+    "tags": [
+      "awesome",
+      "awesome-list",
+      "awesome-lists"
+    ],
+    "cover": "https://avatars.githubusercontent.com/u/154399305?v=4",
+    "publish_time": "2026/12/20 09:21:53",
+    "stars": 17
+  },
+  {
+    "title": "awesome-crypto-mining",
+    "description": "A curated list of awesome resources, tools, software, hardware, mining pools, and educational content for cryptocurrency mining. This list covers everything from getting started with mining to advanced tools and techniques for maximizing profitability.",
+    "author": "awelist",
+    "platform": "github",
+    "bvid": "890078718",
+    "url": "https://github.com/awelist/awesome-crypto-mining",
+    "tags": [
+      "awesome",
+      "awesome-list",
+      "awesome-lists"
+    ],
+    "cover": "https://avatars.githubusercontent.com/u/154399305?v=4",
+    "publish_time": "2026/11/17 14:57:26",
+    "stars": 7
+  },
+  {
+    "title": "IOS-26-Hot-raphael",
+    "description": "Apple iOS 26 (Darwin 25.5 / Sweet xnu) on Redmi K20 Pro Premium (raphael, SM8150-AC): display + Goodix GT9886 touch bring-up patch (0325), hardware status table and bring-up notes",
+    "author": "saurora37",
+    "platform": "github",
+    "bvid": "1501612784",
+    "url": "https://github.com/saurora37/IOS-26-Hot-raphael",
+    "tags": [
+      "开源工程"
+    ],
+    "cover": "https://avatars.githubusercontent.com/u/341905923?v=4",
+    "publish_time": "2026/12/29 08:55:26",
+    "stars": 0
+  },
+  {
+    "title": "ztachip",
+    "description": "Opensource software/hardware platform to build edge AI solutions deployed on FPGA or custom ASIC hardware.",
+    "author": "ztachip",
+    "platform": "github",
+    "bvid": "305174379",
+    "url": "https://github.com/ztachip/ztachip",
+    "tags": [
+      "开源工程"
+    ],
+    "cover": "https://avatars.githubusercontent.com/u/10762774?v=4",
+    "publish_time": "2026/12/28 12:34:15",
+    "stars": 344
+  },
+  {
+    "title": "Magnetar",
+    "description": "Magnetar is a hardware-agnostic compute runtime for AI, written in Rust. It compiles and executes computation graphs across CPUs, GPUs, NPUs, TPUs and future accelerators through a modular plugin architecture, providing a portable, high-performance foundation for next-generation AI systems.",
+    "author": "astorise",
+    "platform": "github",
+    "bvid": "1340451612",
+    "url": "https://github.com/astorise/Magnetar",
+    "tags": [
+      "开源工程"
+    ],
+    "cover": "https://avatars.githubusercontent.com/u/6298458?v=4",
+    "publish_time": "2026/11/17 05:18:32",
+    "stars": 1
+  },
+  {
+    "title": "ShokirovOS",
+    "description": "ShokirovOS (Falcon) is an experimental x86-64 operating system project featuring a custom kernel, a modern graphical desktop, UEFI boot support, and a focus on system security, performance, and hardware compatibility.",
+    "author": "Darkness-css",
+    "platform": "github",
+    "bvid": "1517601402",
+    "url": "https://github.com/Darkness-css/ShokirovOS",
+    "tags": [
+      "开源工程"
+    ],
+    "cover": "https://avatars.githubusercontent.com/u/257779584?v=4",
+    "publish_time": "2026/12/30 05:00:51",
+    "stars": 0
+  },
+  {
+    "title": "awesome-circular-economy",
+    "description": "A curated list of resources for circular economy modeling, material flow analysis (MFA), life cycle assessment (LCA), eco-design, industrial symbiosis, and open hardware recycling systems.",
+    "author": "awelist",
+    "platform": "github",
+    "bvid": "1446335169",
+    "url": "https://github.com/awelist/awesome-circular-economy",
+    "tags": [
+      "awesome",
+      "awesome-list",
+      "awesome-lists"
+    ],
+    "cover": "https://avatars.githubusercontent.com/u/154399305?v=4",
+    "publish_time": "2026/12/28 19:43:06",
+    "stars": 2
+  },
+  {
+    "title": "MPC-Chop-Lab",
+    "description": "MPC Chop Lab - Sample Chopper and Sequencer",
+    "author": "Echoscape",
+    "platform": "github",
+    "bvid": "1493273550",
+    "url": "https://github.com/Echoscape/MPC-Chop-Lab",
+    "tags": [
+      "开源工程"
+    ],
+    "cover": "https://avatars.githubusercontent.com/u/56422149?v=4",
+    "publish_time": "2026/12/30 02:47:07",
+    "stars": 1
+  },
+  {
+    "title": "thezero",
+    "description": "The Zero — cobertura viral de tech no Brasil. IA, hardware, consoles, gadgets. thezero.com.br",
+    "author": "laviorg",
+    "platform": "github",
+    "bvid": "1375897727",
+    "url": "https://github.com/laviorg/thezero",
+    "tags": [
+      "开源工程"
+    ],
+    "cover": "https://avatars.githubusercontent.com/u/309098715?v=4",
+    "publish_time": "2026/11/12 11:38:37",
+    "stars": 0
+  },
+  {
+    "title": "CreationEngineRaytracing",
+    "description": "A module that adds hardware raytracing to compatible Creation Engine games.",
+    "author": "Gistix",
+    "platform": "github",
+    "bvid": "1154926374",
+    "url": "https://github.com/Gistix/CreationEngineRaytracing",
+    "tags": [
+      "开源工程"
+    ],
+    "cover": "https://avatars.githubusercontent.com/u/5958298?v=4",
+    "publish_time": "2026/12/29 10:29:10",
+    "stars": 18
+  },
+  {
+    "title": "UC-Desktop",
+    "description": "Desktop client for UCAgent Global, Super and Sub hardware verification workflows.",
+    "author": "GarethAres",
+    "platform": "github",
+    "bvid": "1517606632",
+    "url": "https://github.com/GarethAres/UC-Desktop",
+    "tags": [
+      "开源工程"
+    ],
+    "cover": "https://avatars.githubusercontent.com/u/49511106?v=4",
+    "publish_time": "2026/12/30 05:08:16",
+    "stars": 0
+  },
+  {
+    "title": "awesome-audio-engineering",
+    "description": "A curated list of tools, software, libraries, standards, hardware resources, workflows, and learning materials for audio engineering.",
+    "author": "awelist",
+    "platform": "github",
+    "bvid": "1115457904",
+    "url": "https://github.com/awelist/awesome-audio-engineering",
+    "tags": [
+      "audio",
+      "audio-engineering",
+      "awesome"
+    ],
+    "cover": "https://avatars.githubusercontent.com/u/154399305?v=4",
+    "publish_time": "2026/12/28 19:43:15",
+    "stars": 14
+  },
+  {
+    "title": "edge-witness",
+    "description": "Cross-hardware attestation seed: an edge board emits a hash-chained measurement tape; another machine verifies it over the wire.",
+    "author": "SuperInstance",
+    "platform": "github",
+    "bvid": "1517607288",
+    "url": "https://github.com/SuperInstance/edge-witness",
+    "tags": [
+      "开源工程"
+    ],
+    "cover": "https://avatars.githubusercontent.com/u/193104091?v=4",
+    "publish_time": "2026/12/30 05:08:01",
+    "stars": 0
+  },
+  {
+    "title": "awesome-ai-hardware",
+    "description": "A curated list of resources for AI hardware accelerators, neural processing units (NPUs), tensor processing units (TPUs), hardware-level kernel optimization, systolic array architectures, and open-source EDA design flows.",
+    "author": "awelist",
+    "platform": "github",
+    "bvid": "1452961164",
+    "url": "https://github.com/awelist/awesome-ai-hardware",
+    "tags": [
+      "ai",
+      "ai-hardware",
+      "artificial-intelligence"
+    ],
+    "cover": "https://avatars.githubusercontent.com/u/154399305?v=4",
+    "publish_time": "2026/11/28 02:14:53",
+    "stars": 2
+  },
+  {
+    "title": "CULTURE-MPC-VST",
+    "description": "ECHOSCAPE Culture for MPC standalone",
+    "author": "Echoscape",
+    "platform": "github",
+    "bvid": "1512046412",
+    "url": "https://github.com/Echoscape/CULTURE-MPC-VST",
+    "tags": [
+      "开源工程"
+    ],
+    "cover": "https://avatars.githubusercontent.com/u/56422149?v=4",
+    "publish_time": "2026/12/28 02:24:55",
+    "stars": 0
+  },
+  {
+    "title": "HWID-Spoofer-v2-5-Hardware-ID-Virtualization-Cleaner-EAC-BattlEye-Xenuine",
+    "description": "HWID Spoofer v2.5 Hardware Identity Virtualization Motherboard Disk SMBIOS GPU MAC Spoofer Cleaner BattlEye EAC Xenuine Rust Tarkov Warzone PUBG",
+    "author": "ChameleonMaster",
+    "platform": "github",
+    "bvid": "1397099529",
+    "url": "https://github.com/ChameleonMaster/HWID-Spoofer-v2-5-Hardware-ID-Virtualization-Cleaner-EAC-BattlEye-Xenuine",
+    "tags": [
+      "battleye-spoofer",
+      "dayz-spoofer",
+      "disk-serial-spoofer"
+    ],
+    "cover": "https://avatars.githubusercontent.com/u/335902928?v=4",
+    "publish_time": "2026/12/30 05:07:07",
+    "stars": 28
+  },
+  {
+    "title": "geotwin-fno",
+    "description": "2D THM Geothermal EGS Simulator + From-Scratch NumPy PI-FNO Neural Operator + Closed-Loop MPC + Bayesian OED",
+    "author": "hugokeisterv3098-ctrl",
+    "platform": "github",
+    "bvid": "1516220909",
+    "url": "https://github.com/hugokeisterv3098-ctrl/geotwin-fno",
+    "tags": [
+      "digital-twin",
+      "fourier-neural-operator",
+      "geothermal"
+    ],
+    "cover": "https://avatars.githubusercontent.com/u/267947698?v=4",
+    "publish_time": "2026/12/29 08:37:59",
+    "stars": 0
+  },
+  {
+    "title": "awesome-ai-edge-computing",
+    "description": "A curated list of awesome tools, frameworks, libraries, and resources for running AI models on edge devices, including smartphones, IoT devices, embedded systems, and hardware accelerators. Edge AI focuses on processing data locally on the device, reducing latency and enhancing privacy.",
+    "author": "awelist",
+    "platform": "github",
+    "bvid": "890070783",
+    "url": "https://github.com/awelist/awesome-ai-edge-computing",
+    "tags": [
+      "ai",
+      "awesome",
+      "awesome-list"
+    ],
+    "cover": "https://avatars.githubusercontent.com/u/154399305?v=4",
+    "publish_time": "2026/12/28 19:43:30",
+    "stars": 37
+  },
+  {
+    "title": "STARLINE-MPC-VST",
+    "description": "Starline MPC VST",
+    "author": "Echoscape",
+    "platform": "github",
+    "bvid": "1511466653",
+    "url": "https://github.com/Echoscape/STARLINE-MPC-VST",
+    "tags": [
+      "开源工程"
+    ],
+    "cover": "https://avatars.githubusercontent.com/u/56422149?v=4",
+    "publish_time": "2026/12/28 02:25:14",
     "stars": 0
   },
   {
@@ -1282,241 +1058,431 @@
     "stars": 3
   },
   {
-    "title": "NMOX-Studio",
-    "description": "Desktop IDE for web developers: editor, debugger, browser, DB and API clients, and a task rack you wire like studio hardware. macOS · Windows · Linux · Apache-2.0",
-    "author": "NMOX",
+    "title": "linux-companion-by-rmd",
+    "description": "A Linux maintenance and hardware-monitoring dashboard. Free software with optional donations.",
+    "author": "RMD81",
     "platform": "github",
-    "bvid": "838005413",
-    "url": "https://github.com/NMOX/NMOX-Studio",
+    "bvid": "1517598613",
+    "url": "https://github.com/RMD81/linux-companion-by-rmd",
     "tags": [
-      "angular",
-      "development",
-      "devops"
+      "开源工程"
     ],
-    "cover": "https://avatars.githubusercontent.com/u/5249909?v=4",
-    "publish_time": "2026/11/11 16:16:45",
+    "cover": "https://avatars.githubusercontent.com/u/375442266?v=4",
+    "publish_time": "2026/12/30 05:06:45",
+    "stars": 0
+  },
+  {
+    "title": "mpc-mate",
+    "description": "MCP server + CLI that makes the song on an Akai MPC (.xpj) readable for AI assistants",
+    "author": "brcina",
+    "platform": "github",
+    "bvid": "1476069163",
+    "url": "https://github.com/brcina/mpc-mate",
+    "tags": [
+      "开源工程"
+    ],
+    "cover": "https://avatars.githubusercontent.com/u/65545055?v=4",
+    "publish_time": "2026/12/20 21:04:06",
+    "stars": 1
+  },
+  {
+    "title": "pocket-targets",
+    "description": "Standalone hardware targets, prebuilt generic runtimes, and zero-SDK repacking/flashing adapters for PocketJS.",
+    "author": "pocket-nexus",
+    "platform": "github",
+    "bvid": "1498837144",
+    "url": "https://github.com/pocket-nexus/pocket-targets",
+    "tags": [
+      "开源工程"
+    ],
+    "cover": "https://avatars.githubusercontent.com/u/299849304?v=4",
+    "publish_time": "2026/12/25 14:47:30",
+    "stars": 2
+  },
+  {
+    "title": "PAA30_Software",
+    "description": "PAA-30 portable DC power quality analyzer: BK7258 firmware, LVGL UI, ADS1115/INA282 measurement, SD CSV recording, WiFi SoftAP/HTTP, hardware docs",
+    "author": "liunian171",
+    "platform": "github",
+    "bvid": "1517566486",
+    "url": "https://github.com/liunian171/PAA30_Software",
+    "tags": [
+      "开源工程"
+    ],
+    "cover": "https://avatars.githubusercontent.com/u/238789279?v=4",
+    "publish_time": "2026/12/30 04:18:58",
+    "stars": 0
+  },
+  {
+    "title": "components",
+    "description": "Modern tech components 101: a plain-language guide to the building blocks of today's hardware and software systems",
+    "author": "divine-benevolence",
+    "platform": "github",
+    "bvid": "1517605759",
+    "url": "https://github.com/divine-benevolence/components",
+    "tags": [
+      "开源工程"
+    ],
+    "cover": "https://avatars.githubusercontent.com/u/20185103?v=4",
+    "publish_time": "2026/12/30 05:24:14",
+    "stars": 0
+  },
+  {
+    "title": "hil-ci-farm",
+    "description": "Simulation-first HIL CI farm for embedded firmware — Renode/QEMU targets on GitHub-hosted CI, automated fault injection & git-bisect localization. Hardware target is an interface, not yet implemented.",
+    "author": "Terrywu0208",
+    "platform": "github",
+    "bvid": "1516035333",
+    "url": "https://github.com/Terrywu0208/hil-ci-farm",
+    "tags": [
+      "开源工程"
+    ],
+    "cover": "https://avatars.githubusercontent.com/u/75594915?v=4",
+    "publish_time": "2026/12/29 03:51:26",
+    "stars": 0
+  },
+  {
+    "title": "kestrike",
+    "description": "A hardware-oriented cache whose objects live on a block device.",
+    "author": "ahrav",
+    "platform": "github",
+    "bvid": "1473507538",
+    "url": "https://github.com/ahrav/kestrike",
+    "tags": [
+      "开源工程"
+    ],
+    "cover": "https://avatars.githubusercontent.com/u/21311841?v=4",
+    "publish_time": "2026/12/6 11:01:33",
+    "stars": 1
+  },
+  {
+    "title": "GBA-Emulator-HelpWanted",
+    "description": "Game Boy Advance emulator and debugger in VB.NET for Windows (.NET 8). No BIOS needed for 6,914/6,914 mGBA v0-r83 checks (fresh boot per group). 19/19 hardware test ROMs, cartridge RTC, EEPROM and save-state replay. Public Windows CI.",
+    "author": "tiadiff",
+    "platform": "github",
+    "bvid": "1266648582",
+    "url": "https://github.com/tiadiff/GBA-Emulator-HelpWanted",
+    "tags": [
+      "arm7tdmi",
+      "debugger",
+      "dotnet"
+    ],
+    "cover": "https://avatars.githubusercontent.com/u/126512876?v=4",
+    "publish_time": "2026/12/29 22:40:09",
+    "stars": 0
+  },
+  {
+    "title": "Sounce",
+    "description": "A lightweight, native Windows digital audio workstation built with C++20 and JUCE. Multitrack recording, MIDI sequencing, synthesis, audio effects, automation and VST3 plugin hosting in a hardware-inspired interface.",
+    "author": "Arhaan-Siddiquee",
+    "platform": "github",
+    "bvid": "1516798989",
+    "url": "https://github.com/Arhaan-Siddiquee/Sounce",
+    "tags": [
+      "audio-engine",
+      "audio-processing",
+      "cpp"
+    ],
+    "cover": "https://avatars.githubusercontent.com/u/85843373?v=4",
+    "publish_time": "2026/12/30 05:10:06",
+    "stars": 0
+  },
+  {
+    "title": "exword-dp10",
+    "description": "Reverse engineering, hardware documentation and homebrew development for CASIO EX-word DATAPLUS 10.",
+    "author": "mikairyuu",
+    "platform": "github",
+    "bvid": "1513668178",
+    "url": "https://github.com/mikairyuu/exword-dp10",
+    "tags": [
+      "casio",
+      "dataplus",
+      "dataplus-10"
+    ],
+    "cover": "https://avatars.githubusercontent.com/u/22415344?v=4",
+    "publish_time": "2026/12/27 12:30:04",
+    "stars": 0
+  },
+  {
+    "title": "Embedded.Systems.Engineering.Days.51.To.55",
+    "description": "Safety-critical embedded C for factory and plant hardware: fail-safe inputs, watchdogs, diagnostics, no dynamic allocation.",
+    "author": "MASHHOOD2019",
+    "platform": "github",
+    "bvid": "1517589231",
+    "url": "https://github.com/MASHHOOD2019/Embedded.Systems.Engineering.Days.51.To.55",
+    "tags": [
+      "embedded-c",
+      "firmware",
+      "functional-safety"
+    ],
+    "cover": "https://avatars.githubusercontent.com/u/145908627?v=4",
+    "publish_time": "2026/12/30 05:06:51",
+    "stars": 0
+  },
+  {
+    "title": "AcroEngine",
+    "description": "Geometric PD, LQR and linear MPC on a simulated quadrotor, with equal tuning effort on a GPU",
+    "author": "chrismcgale",
+    "platform": "github",
+    "bvid": "1516892418",
+    "url": "https://github.com/chrismcgale/AcroEngine",
+    "tags": [
+      "开源工程"
+    ],
+    "cover": "https://avatars.githubusercontent.com/u/56483395?v=4",
+    "publish_time": "2026/12/29 20:37:07",
+    "stars": 0
+  },
+  {
+    "title": "mechanical-portfolio-projects",
+    "description": "Mechanical design portfolio | SolidWorks, AutoCAD, Fusion and Simulink",
+    "author": "vinayst04",
+    "platform": "github",
+    "bvid": "1517601006",
+    "url": "https://github.com/vinayst04/mechanical-portfolio-projects",
+    "tags": [
+      "开源工程"
+    ],
+    "cover": "https://avatars.githubusercontent.com/u/151984389?v=4",
+    "publish_time": "2026/12/30 05:00:49",
+    "stars": 0
+  },
+  {
+    "title": "SortaPix",
+    "description": "A lightweight, privacy-focused alternative to Google Photos, iCloud and OneDrive that runs on your own hardware, with local AI for face, object, scene and text search.",
+    "author": "TNTGuerrilla",
+    "platform": "github",
+    "bvid": "1407982453",
+    "url": "https://github.com/TNTGuerrilla/SortaPix",
+    "tags": [
+      "computer-vision",
+      "face-recognition",
+      "fastapi"
+    ],
+    "cover": "https://avatars.githubusercontent.com/u/140217373?v=4",
+    "publish_time": "2026/10/11 09:03:44",
+    "stars": 0
+  },
+  {
+    "title": "dash-manager",
+    "description": "Native hardware control for Xiaomi Dash (MT6991) - Flutter AOT UI, Rust daemon, root module",
+    "author": "afrizal1211",
+    "platform": "github",
+    "bvid": "1517301417",
+    "url": "https://github.com/afrizal1211/dash-manager",
+    "tags": [
+      "开源工程"
+    ],
+    "cover": "https://avatars.githubusercontent.com/u/344513460?v=4",
+    "publish_time": "2026/12/29 23:09:56",
+    "stars": 0
+  },
+  {
+    "title": "Summer2027-Internships",
+    "description": "Summer 2027 software engineering, data science, AI, quant, product management, and hardware internship postings. Updated daily by Simplify and Pitt CSC.",
+    "author": "SimplifyJobs",
+    "platform": "github",
+    "bvid": "266417772",
+    "url": "https://github.com/SimplifyJobs/Summer2027-Internships",
+    "tags": [
+      "data-science",
+      "fall-2026",
+      "github"
+    ],
+    "cover": "https://avatars.githubusercontent.com/u/63759855?v=4",
+    "publish_time": "2026/12/30 05:07:42",
+    "stars": 48954
+  },
+  {
+    "title": "CHROME-HORIZON-MPC-VST",
+    "description": "ECHOSCAPE Chrome Horizon for MPC standalone",
+    "author": "Echoscape",
+    "platform": "github",
+    "bvid": "1512045784",
+    "url": "https://github.com/Echoscape/CHROME-HORIZON-MPC-VST",
+    "tags": [
+      "开源工程"
+    ],
+    "cover": "https://avatars.githubusercontent.com/u/56422149?v=4",
+    "publish_time": "2026/12/30 05:02:13",
+    "stars": 0
+  },
+  {
+    "title": "pixelmug-development",
+    "description": "Claude skill for PixelMug S1 development: measured hardware behaviour, SDK gotchas and community tools, beside the official pixelmug-studio skill",
+    "author": "kimslawson",
+    "platform": "github",
+    "bvid": "1513265523",
+    "url": "https://github.com/kimslawson/pixelmug-development",
+    "tags": [
+      "开源工程"
+    ],
+    "cover": "https://avatars.githubusercontent.com/u/249884?v=4",
+    "publish_time": "2026/12/27 02:57:21",
+    "stars": 0
+  },
+  {
+    "title": "ui-controls",
+    "description": "AvioWeave UI Controls: browser-rendered game UI controls (action bars, radial menus, direction pads, HUD bars, minimap), ported from Kognabo. Distinct from avioweave/controls (physical hardware).",
+    "author": "avioweave",
+    "platform": "github",
+    "bvid": "1517440318",
+    "url": "https://github.com/avioweave/ui-controls",
+    "tags": [
+      "avioweave",
+      "browser-game",
+      "game-ui"
+    ],
+    "cover": "https://avatars.githubusercontent.com/u/375296066?v=4",
+    "publish_time": "2026/12/30 05:03:20",
+    "stars": 0
+  },
+  {
+    "title": "arch-com",
+    "description": "ARCH hardware description language and compiler",
+    "author": "arch-hdl-lang",
+    "platform": "github",
+    "bvid": "1206621303",
+    "url": "https://github.com/arch-hdl-lang/arch-com",
+    "tags": [
+      "开源工程"
+    ],
+    "cover": "https://avatars.githubusercontent.com/u/271697758?v=4",
+    "publish_time": "2026/12/14 10:17:44",
+    "stars": 80
+  },
+  {
+    "title": "station-suite",
+    "description": "Rust hardware LED/telemetry daemon and 10-tool MCP companion server for custom Yandex Station smart speakers",
+    "author": "websanya",
+    "platform": "github",
+    "bvid": "1501065082",
+    "url": "https://github.com/websanya/station-suite",
+    "tags": [
+      "mcp",
+      "prometheus",
+      "rust"
+    ],
+    "cover": "https://avatars.githubusercontent.com/u/3403777?v=4",
+    "publish_time": "2026/12/17 18:27:15",
+    "stars": 0
+  },
+  {
+    "title": "amber-site",
+    "description": "Amber — een levenslang lerende agent op eigen hardware / a lifelong-learning agent on home hardware",
+    "author": "CM0411",
+    "platform": "github",
+    "bvid": "1363187937",
+    "url": "https://github.com/CM0411/amber-site",
+    "tags": [
+      "开源工程"
+    ],
+    "cover": "https://avatars.githubusercontent.com/u/187231516?v=4",
+    "publish_time": "2026/11/8 21:16:40",
+    "stars": 0
+  },
+  {
+    "title": "SPLINTER-MPC-VST",
+    "description": "Splinter MPC VST",
+    "author": "Echoscape",
+    "platform": "github",
+    "bvid": "1511872797",
+    "url": "https://github.com/Echoscape/SPLINTER-MPC-VST",
+    "tags": [
+      "开源工程"
+    ],
+    "cover": "https://avatars.githubusercontent.com/u/56422149?v=4",
+    "publish_time": "2026/12/28 02:25:13",
+    "stars": 0
+  },
+  {
+    "title": "Canadian-Engineering-Internships-2027",
+    "description": "Summer, Fall and Winter 2027 engineering internships and co-ops in Canada: mechanical, electrical, civil, chemical, manufacturing and hardware engineering, in Toronto, Montreal, Calgary, Vancouver and across the country. Read from employers' own job boards, updated every 2 hours.",
+    "author": "coawp-com",
+    "platform": "github",
+    "bvid": "1459109243",
+    "url": "https://github.com/coawp-com/Canadian-Engineering-Internships-2027",
+    "tags": [
+      "2027-internships",
+      "canada",
+      "canada-coop"
+    ],
+    "cover": "https://avatars.githubusercontent.com/u/351990844?v=4",
+    "publish_time": "2026/12/24 01:53:27",
     "stars": 3
   },
   {
-    "title": "AnonLab",
-    "description": "Tecnologia, hacking etico, hardware e informatica. Guide, strumenti e approfondimenti su IT, cybersecurity, reti e sistemi. Un portale moderno per appassionati e professionisti.",
-    "author": "perezangelo",
+    "title": "gaming-rss-radar",
+    "description": "Automated gaming & hardware RSS aggregator with Gemini filtering and Telegram alerts",
+    "author": "yourprettygood",
     "platform": "github",
-    "bvid": "1207293186",
-    "url": "https://github.com/perezangelo/AnonLab",
+    "bvid": "1484888976",
+    "url": "https://github.com/yourprettygood/gaming-rss-radar",
     "tags": [
       "开源工程"
     ],
-    "cover": "https://avatars.githubusercontent.com/u/275164899?v=4",
-    "publish_time": "2026/12/25 07:53:43",
+    "cover": "https://avatars.githubusercontent.com/u/79272017?v=4",
+    "publish_time": "2026/12/5 16:40:39",
     "stars": 0
   },
   {
-    "title": "vibe-manufacturing-mcp",
-    "description": "Hosted remote MCP server (33 tools + 6 resources + 4 prompts, no API key): hardware BOM planning, process break-even calc, DFM, live pricing, docs, AI-readiness audit, feedback & direct RFQs at 0% fee.",
-    "author": "shufflethis",
+    "title": "opengeni",
+    "description": "Open, self-hostable agentic service for organizations — durable, replayable agent sessions, human approvals, governed credentials and memory, running in managed sandboxes or on your own hardware. Apache-2.0.",
+    "author": "Cloudgeni-ai",
     "platform": "github",
-    "bvid": "1403209458",
-    "url": "https://github.com/shufflethis/vibe-manufacturing-mcp",
+    "bvid": "1212552738",
+    "url": "https://github.com/Cloudgeni-ai/opengeni",
     "tags": [
-      "ai-agents",
-      "cad",
-      "claude-code"
+      "agent-runtime",
+      "agents",
+      "ai-agents"
     ],
-    "cover": "https://avatars.githubusercontent.com/u/201637300?v=4",
-    "publish_time": "2026/12/29 05:55:49",
-    "stars": 0
+    "cover": "https://avatars.githubusercontent.com/u/192358198?v=4",
+    "publish_time": "2026/12/19 12:10:15",
+    "stars": 233
   },
   {
-    "title": "DecaTone",
-    "description": "An open source custom internet phone switch system targeting the use of old phone hardware to grant new nostalgic experiences, custom web front-end included.",
-    "author": "TylerHats",
+    "title": "Spoofer",
+    "description": "Universal hardware spoofer — spoof CPU, GPU, RAM, NPU, storage, BIOS/TPM, network, identifiers and more from a single executable",
+    "author": "fritzevan9555-svg",
     "platform": "github",
-    "bvid": "1342259665",
-    "url": "https://github.com/TylerHats/DecaTone",
-    "tags": [
-      "retrofit",
-      "rotary-phone",
-      "self-hosted"
-    ],
-    "cover": "https://avatars.githubusercontent.com/u/193635925?v=4",
-    "publish_time": "2026/12/11 03:56:17",
-    "stars": 0
-  },
-  {
-    "title": "vlop-clean",
-    "description": "Otimizador de hardware e organizador de arquivos com cofre criptografado e ferramentas PDF | Hardware optimizer and file organizer with encrypted vault and PDF tools",
-    "author": "tonysantquees95-code",
-    "platform": "github",
-    "bvid": "1454380980",
-    "url": "https://github.com/tonysantquees95-code/vlop-clean",
+    "bvid": "1509937036",
+    "url": "https://github.com/fritzevan9555-svg/Spoofer",
     "tags": [
       "开源工程"
     ],
-    "cover": "https://avatars.githubusercontent.com/u/350549159?v=4",
-    "publish_time": "2026/12/29 06:00:44",
+    "cover": "https://avatars.githubusercontent.com/u/289349450?v=4",
+    "publish_time": "2026/12/26 16:26:48",
     "stars": 0
   },
   {
-    "title": "FSDMS-Cloud-Lab",
-    "description": "FSDMS Cloud Computing Experiment — Hardware diagnostics and cloud infrastructure research.",
-    "author": "waqilislamrasheed-a11y",
+    "title": "SentinelAI",
+    "description": "Local-first Windows hardware telemetry dashboard with alerts, Game Mode, driver audit, and local LLM chat.",
+    "author": "williamshere",
     "platform": "github",
-    "bvid": "1516108517",
-    "url": "https://github.com/waqilislamrasheed-a11y/FSDMS-Cloud-Lab",
+    "bvid": "1416072225",
+    "url": "https://github.com/williamshere/SentinelAI",
+    "tags": [
+      "hardware-monitoring",
+      "local-llm",
+      "pyside6"
+    ],
+    "cover": "https://avatars.githubusercontent.com/u/257664442?v=4",
+    "publish_time": "2026/12/30 03:58:39",
+    "stars": 0
+  },
+  {
+    "title": "Internships-jobs",
+    "description": "Summer 2027 software, data, ML, hardware and product internships — updated nightly from 6,700+ Greenhouse and Ashby job boards by RoleInbox",
+    "author": "CO0Oper",
+    "platform": "github",
+    "bvid": "1379439702",
+    "url": "https://github.com/CO0Oper/Internships-jobs",
     "tags": [
       "开源工程"
     ],
-    "cover": "https://avatars.githubusercontent.com/u/281415839?v=4",
-    "publish_time": "2026/12/29 05:05:54",
+    "cover": "https://avatars.githubusercontent.com/u/44068115?v=4",
+    "publish_time": "2026/11/12 05:00:10",
     "stars": 0
-  },
-  {
-    "title": "MonitorDeHardware_Python",
-    "description": "暂无描述",
-    "author": "Rarx7",
-    "platform": "github",
-    "bvid": "1514652713",
-    "url": "https://github.com/Rarx7/MonitorDeHardware_Python",
-    "tags": [
-      "开源工程"
-    ],
-    "cover": "https://avatars.githubusercontent.com/u/114433229?v=4",
-    "publish_time": "2026/12/28 05:40:14",
-    "stars": 0
-  },
-  {
-    "title": "liberatedbread-protocol-specs",
-    "description": "Clean-room, reverse-engineered protocol specs for locally-controllable IoT devices — Bluetooth LE and Wi-Fi/LAN — so abandoned hardware keeps working.",
-    "author": "liberatedbread",
-    "platform": "github",
-    "bvid": "1314517875",
-    "url": "https://github.com/liberatedbread/liberatedbread-protocol-specs",
-    "tags": [
-      "开源工程"
-    ],
-    "cover": "https://avatars.githubusercontent.com/u/298136959?v=4",
-    "publish_time": "2026/11/11 11:15:53",
-    "stars": 0
-  },
-  {
-    "title": "IOS-26-Hot-raphael",
-    "description": "Apple iOS 26 (Darwin 25.5 / Sweet xnu) on Redmi K20 Pro Premium (raphael, SM8150-AC): display + Goodix GT9886 touch bring-up patch (0325), hardware status table and bring-up notes",
-    "author": "saurora37",
-    "platform": "github",
-    "bvid": "1501612784",
-    "url": "https://github.com/saurora37/IOS-26-Hot-raphael",
-    "tags": [
-      "开源工程"
-    ],
-    "cover": "https://avatars.githubusercontent.com/u/341905923?v=4",
-    "publish_time": "2026/12/27 07:08:44",
-    "stars": 0
-  },
-  {
-    "title": "MultiAgent-Usage",
-    "description": "Real-time AI coding agent monitor for macOS. Track Codex and Claude token rates, usage, quotas, estimated API costs and hardware across your Mac and remote SSH hosts.",
-    "author": "Tyreal-Izual",
-    "platform": "github",
-    "bvid": "1291404934",
-    "url": "https://github.com/Tyreal-Izual/MultiAgent-Usage",
-    "tags": [
-      "开源工程"
-    ],
-    "cover": "https://avatars.githubusercontent.com/u/95913677?v=4",
-    "publish_time": "2026/12/28 21:22:09",
-    "stars": 1
-  },
-  {
-    "title": "Emissive",
-    "description": "Distant horizon edit for low end mobile hardware ",
-    "author": "nhtcsghjbk-creator",
-    "platform": "github",
-    "bvid": "1516089017",
-    "url": "https://github.com/nhtcsghjbk-creator/Emissive",
-    "tags": [
-      "开源工程"
-    ],
-    "cover": "https://avatars.githubusercontent.com/u/355495382?v=4",
-    "publish_time": "2026/12/29 04:44:18",
-    "stars": 0
-  },
-  {
-    "title": "swole",
-    "description": "Deterministic Rust benchmarks under SwoleSim (x86_64 simulator) and paired hardware timing, with line and assembly diffs",
-    "author": "kixel-ai",
-    "platform": "github",
-    "bvid": "1472738961",
-    "url": "https://github.com/kixel-ai/swole",
-    "tags": [
-      "benchmark",
-      "benchmarking",
-      "cargo"
-    ],
-    "cover": "https://avatars.githubusercontent.com/u/355263551?v=4",
-    "publish_time": "2026/12/26 18:52:27",
-    "stars": 0
-  },
-  {
-    "title": "rack-cable-audit",
-    "description": "Offline rack cabling and transceiver cutsheet auditor for switch/host EEPROM and LLDP/IB dumps.",
-    "author": "eliasbakhtani",
-    "platform": "github",
-    "bvid": "1516151493",
-    "url": "https://github.com/eliasbakhtani/rack-cable-audit",
-    "tags": [
-      "cli",
-      "hardware",
-      "infiniband"
-    ],
-    "cover": "https://avatars.githubusercontent.com/u/166187944?v=4",
-    "publish_time": "2026/12/29 05:52:58",
-    "stars": 0
-  },
-  {
-    "title": "gpu-preflight-gate",
-    "description": "Offline fail-closed pre-flight hardware gate for multi-GPU nodes (nvidia-smi/Xid, lspci PCIe Gen5/AER, ipmitool SEL/SDR, ethtool DOM) backed by SQLite WAL.",
-    "author": "eliasbakhtani",
-    "platform": "github",
-    "bvid": "1515964797",
-    "url": "https://github.com/eliasbakhtani/gpu-preflight-gate",
-    "tags": [
-      "ai-infrastructure",
-      "fleet-reliability",
-      "gpu-infrastructure"
-    ],
-    "cover": "https://avatars.githubusercontent.com/u/166187944?v=4",
-    "publish_time": "2026/12/29 03:03:59",
-    "stars": 0
-  },
-  {
-    "title": "airsafe_device_software",
-    "description": "AirSafe air-quality monitoring device firmware, Python backend, frontend dashboard and hardware docs.",
-    "author": "Dinesh123207",
-    "platform": "github",
-    "bvid": "1427247175",
-    "url": "https://github.com/Dinesh123207/airsafe_device_software",
-    "tags": [
-      "air-quality",
-      "esp32",
-      "firmware"
-    ],
-    "cover": "https://avatars.githubusercontent.com/u/66234432?v=4",
-    "publish_time": "2026/12/28 08:29:10",
-    "stars": 0
-  },
-  {
-    "title": "AI-driven-Embedded-Development-Platform",
-    "description": "AI agents build, flash, test, and debug embedded boards on a Linux server over MCP: CI/CD/CT, hardware verification, and automated debugging",
-    "author": "JeonghunLee",
-    "platform": "github",
-    "bvid": "1509963757",
-    "url": "https://github.com/JeonghunLee/AI-driven-Embedded-Development-Platform",
-    "tags": [
-      "开源工程"
-    ],
-    "cover": "https://avatars.githubusercontent.com/u/8215077?v=4",
-    "publish_time": "2026/12/28 15:22:09",
-    "stars": 1
   }
 ]
